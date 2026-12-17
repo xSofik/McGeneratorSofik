@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Generator by Sofik – mikstury, enchanty, koordy i kalkulatory</title>
+<meta name="description" content="Minecraft Generator by Sofik — darmowe narzędzia do Minecraft Java: mikstury, koordynaty Nether–Overworld, enchanty, XP, obrażenia, moby, jedzenie, rudy i poziomy Y, villagerzy, beacon, trimy, bannery, tellraw, advancementy do 100%, pomysły na budowę, flipy i farmy SMP.">
+<meta name="keywords" content="minecraft, minecraft generator, generator mikstur, przepisy na potki, kalkulator enchantów, łączenie książek kowadło, kalkulator xp, koordynaty nether overworld, przelicznik koordów, villagerzy handel, ceny książek, beacon kalkulator, generator trimów, generator bannerów, tellraw generator, advancementy minecraft, rudy poziomy y, moby xp, najlepsze jedzenie minecraft, kalkulator obrażeń, flipy donut smp, kalkulator farm">
+<meta name="author" content="Sofik">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1a2413">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Minecraft Generator by Sofik">
+<meta property="og:description" content="Wszystko do Minecrafta w jednym miejscu: mikstury, enchanty, koordy Nether–Overworld, XP, villagerzy, trimy, bannery, tellraw, advancementy, flipy i farmy.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Minecraft Generator by Sofik">
+<meta name="twitter:description" content="Darmowe narzędzia do Minecraft Java: mikstury, enchanty, koordy, XP, villagerzy, beacon, trimy, bannery, tellraw i advancementy.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Minecraft Generator by Sofik","applicationCategory":"GameApplication","operatingSystem":"Web","inLanguage":"pl","description":"Darmowe narzędzia do Minecraft Java Edition: mikstury, koordynaty Nether–Overworld, enchanty, XP, obrażenia, moby, jedzenie, rudy i poziomy Y, villagerzy, beacon, trimy, bannery, tellraw, advancementy, flipy i farmy SMP.","featureList":["Generator mikstur i przepisów na potki","Przelicznik koordynatów Nether–Overworld","Kalkulator enchantów i łączenia książek na kowadle","Kalkulator XP i poziomów","Kalkulator obrażeń i zbroi","Ranking mobów po XP","Ranking jedzenia","Rudy i poziomy Y","Handel z villagerami i ceny książek","Kalkulator beacona","Generator trimów na zbroję","Generator bannerów","Generator komend tellraw","Lista advancementów do 100% gry","Pomysły na budowę w survivalu","Kalkulator flipów i farm SMP"],"author":{"@type":"Person","name":"Sofik","sameAs":["https://www.youtube.com/channel/UCmCqRFu9ntoJjMcoVUj5QTg","https://discord.com/invite/8UN9ZjhVNB"]}}
+</script>
+<style>
+:root{--bg:#1a2413;--panel:#243118;--panel2:#2e4020;--text:#f2f5e9;--muted:#b9c7a3;--accent:#7ac74f;--accent2:#4a7c2f;--gold:#ffcf4d;--red:#ff6b5e;--border:#41592c;--input:#141d0d}
+body.light{--bg:#eef3e4;--panel:#ffffff;--panel2:#e2ecd2;--text:#22300f;--muted:#5a6b45;--accent:#4a7c2f;--accent2:#7ac74f;--gold:#a87400;--red:#c0392b;--border:#c3d4a8;--input:#f7faf0}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{padding:20px 16px 8px;text-align:center;position:relative}
+header h1{margin:0;font-size:clamp(24px,6vw,40px);letter-spacing:.5px}
+header h1 .g{color:var(--accent)}
+header p{color:var(--muted);margin:8px auto;max-width:640px}
+header a{color:var(--gold);font-weight:600;text-decoration:none}
+header a:hover{text-decoration:underline}
+#gearBtn{position:absolute;top:14px;right:14px;background:var(--panel2);border:1px solid var(--border);color:var(--text);border-radius:10px;font-size:20px;padding:6px 11px;cursor:pointer}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px;position:sticky;top:0;background:var(--bg);z-index:50}
+nav button{background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:8px 12px;cursor:pointer;font-size:14px}
+nav button.active{background:var(--accent2);color:#fff;font-weight:700}
+main{max-width:980px;margin:0 auto;padding:8px 14px 30px}
+section.tab{display:none}section.tab.active{display:block}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:16px;margin:12px 0}
+h2{margin:4px 0 12px}h3{margin:14px 0 8px}
+label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+input,select,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--input);color:var(--text);font-size:16px}
+input[type=checkbox],input[type=radio],input[type=range],input[type=color]{width:auto}
+input[type=color]{padding:2px;height:42px;width:64px}
+button.btn{background:var(--accent2);color:#fff;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;font-size:15px;font-weight:600;margin:6px 6px 6px 0}
+button.btn.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--border)}
+button.btn.danger{background:#8e2f25}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media(max-width:640px){.row,.row3{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--border);text-align:left}
+th{color:var(--muted);cursor:pointer;white-space:nowrap}
+.big{font-size:26px;font-weight:800}
+.good{color:var(--accent)}.bad{color:var(--red)}.gold{color:var(--gold)}.muted{color:var(--muted)}
+.badge{display:inline-block;background:var(--panel2);border:1px solid var(--border);border-radius:20px;padding:2px 10px;font-size:12px;margin:2px}
+ol.steps li{margin:8px 0;line-height:1.45}
+
+.enchRow{display:flex;align-items:center;gap:12px;padding:12px 4px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.enchRow .enchName{flex:1;min-width:150px;font-size:17px}
+.enchRow input[type=checkbox]{transform:scale(1.7);margin:0 4px}
+.lvlBox{display:flex;align-items:center;gap:8px}
+.lvlBox button{width:54px;height:54px;font-size:28px;font-weight:800;border-radius:12px;border:1px solid var(--border);background:var(--panel2);color:var(--text);cursor:pointer}
+.lvlBox button:disabled{opacity:.35;cursor:default}
+.lvlNum{min-width:92px;text-align:center;font-size:30px;font-weight:900;color:var(--gold);background:var(--input);border:2px solid var(--border);border-radius:12px;padding:6px 4px;line-height:1.15}
+.lvlNum small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+.enchStep{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid var(--border);border-radius:12px;margin:8px 0;background:var(--panel2)}
+.enchStep .no{font-size:22px;font-weight:900;color:var(--accent);min-width:34px;text-align:center}
+.enchStep .what{flex:1;line-height:1.45}
+.enchStep .cost{font-size:20px;font-weight:900;color:var(--gold);white-space:nowrap;text-align:right}
+.enchStep .cost small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+.enchStep.tooExp{border-color:var(--red)}
+canvas.pixel{image-rendering:pixelated;image-rendering:crisp-edges}
+.trimIcons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.trimIcons figure{margin:0;text-align:center}
+.trimIcons figcaption{font-size:12px;color:var(--muted);margin-top:4px;max-width:96px}
+.texFallback{display:flex;align-items:center;justify-content:center;min-height:120px;border:2px dashed var(--border);border-radius:12px;color:var(--muted);padding:14px;text-align:center}
+.grid3x3{display:grid;grid-template-columns:repeat(3,74px);gap:6px;justify-content:center;margin:12px 0}
+.grid3x3 div{height:74px;background:var(--input);border:2px solid var(--border);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;padding:4px;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:20px;padding:6px 12px;cursor:pointer}
+.chips button.on{background:var(--accent2);color:#fff;font-weight:700}
+.progress{height:18px;background:var(--input);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.progress>div{height:100%;background:var(--accent);transition:width .3s}
+.check{display:flex;gap:10px;align-items:flex-start;padding:8px;border-bottom:1px solid var(--border)}
+.check input{margin-top:3px;transform:scale(1.3)}
+.check.done .nm{text-decoration:line-through;color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:22px 10px 34px;font-size:14px}
+#settingsModal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100;align-items:center;justify-content:center}
+#settingsModal.open{display:flex}
+#settingsModal .box{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:20px;width:min(92vw,400px)}
+.swatch{width:34px;height:34px;border-radius:8px;border:2px solid var(--border);cursor:pointer;display:inline-block;margin:3px}
+.kv{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)}
+code.cmd{display:block;background:#0d0d0d;color:#b6f09c;padding:12px;border-radius:10px;word-break:break-all;font-size:13px;margin:10px 0}
+#tellText{background:#111;color:#fff;border:2px solid var(--border);border-radius:10px;padding:14px;min-height:56px;font-size:18px;font-family:"Courier New",monospace;outline:none}
+.bannerPrev,.trimPrev{display:flex;justify-content:center;margin:12px 0}
+small.hint{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+<button id="gearBtn" title="Ustawienia" aria-label="Ustawienia">⚙️</button>
+<h1>⛏️ Minecraft <span class="g">Generator</span> by Sofik</h1>
+<p>Wszystko do Minecrafta w jednym miejscu: mikstury, koordy, enchanty, villagerzy, trimy, bannery, flipy i farmy, advancementy i tellraw.<br>
+🎬 YouTube: <a href="https://www.youtube.com/channel/UCmCqRFu9ntoJjMcoVUj5QTg" target="_blank" rel="noopener">kanał Sofika</a> &nbsp;•&nbsp; 💬 Discord: <a href="https://discord.com/invite/8UN9ZjhVNB" target="_blank" rel="noopener">serwer Sofika</a></p>
+</header>
+<nav id="nav"></nav>
+<main id="main"></main>
+<footer>Generator for Minecraft Java Edition
+<p style="max-width:760px;margin:10px auto 0;line-height:1.5">Darmowe narzędzia do Minecrafta: generator mikstur i przepisy na potki, przelicznik koordynatów Nether–Overworld, kalkulator enchantów i łączenia książek na kowadle, kalkulator XP, kalkulator obrażeń i zbroi, ranking mobów po XP, najlepsze jedzenie, rudy i poziomy Y do kopania, handel z villagerami, kalkulator beacona, generator trimów na zbroję, generator bannerów, generator komend tellraw, wszystkie advancementy do 100% gry, pomysły na budowę w survivalu oraz kalkulator flipów i farm na serwery SMP.</p>
+</footer>
+<div id="settingsModal"><div class="box">
+<h3 style="margin-top:0">⚙️ Ustawienia</h3>
+<label>Tryb wyglądu</label>
+<select id="setTheme"><option value="system">Systemowy</option><option value="dark">Ciemny</option><option value="light">Jasny</option></select>
+<label><input type="checkbox" id="setSound"> Dźwięki klikania</label>
+<label>Głośność dźwięków</label>
+<input type="range" id="setVol" min="0" max="100" value="50">
+<div><button class="btn ghost" id="testSound">Odtwórz dźwięk</button>
+<button class="btn" id="closeSettings">Zamknij</button></div>
+</div></div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{const v=localStorage.getItem("mg_"+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem("mg_"+k,JSON.stringify(v))}catch(e){}}};
+function parseNum(v){if(typeof v==="number")return v;let s=String(v??"").trim().toLowerCase().replace(/\s/g,"").replace(",",".");if(!s)return 0;let m=1;if(s.endsWith("k")){m=1e3;s=s.slice(0,-1)}else if(s.endsWith("m")){m=1e6;s=s.slice(0,-1)}else if(s.endsWith("b")){m=1e9;s=s.slice(0,-1)}const n=parseFloat(s);return isNaN(n)?0:n*m}
+function fmt(n){if(!isFinite(n))return"—";const a=Math.abs(n);if(a>=1e9)return(n/1e9).toFixed(2).replace(/\.?0+$/,"")+"b";if(a>=1e6)return(n/1e6).toFixed(2).replace(/\.?0+$/,"")+"m";if(a>=1e3)return(n/1e3).toFixed(1).replace(/\.0$/,"")+"k";return String(Math.round(n*100)/100)}
+const fmtFull=n=>Math.round(n).toLocaleString("pl-PL");
+/* ustawienia */
+let settings=Object.assign({theme:"system",sound:true,vol:50},store.get("settings",{}));
+function applyTheme(){const light=settings.theme==="light"||(settings.theme==="system"&&matchMedia("(prefers-color-scheme: light)").matches);document.body.classList.toggle("light",light)}
+let audioCtx=null;
+function click(){if(!settings.sound)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.frequency.value=660;g.gain.value=(settings.vol/100)*0.12;o.connect(g);g.connect(audioCtx.destination);o.start();g.gain.exponentialRampToValueAtTime(0.0001,audioCtx.currentTime+0.07);o.stop(audioCtx.currentTime+0.08)}catch(e){}}
+document.addEventListener("click",e=>{if(e.target.closest("button"))click()});
+function initSettings(){$("#setTheme").value=settings.theme;$("#setSound").checked=settings.sound;$("#setVol").value=settings.vol;applyTheme();
+$("#gearBtn").onclick=()=>$("#settingsModal").classList.add("open");
+$("#closeSettings").onclick=()=>$("#settingsModal").classList.remove("open");
+$("#settingsModal").addEventListener("click",e=>{if(e.target.id==="settingsModal")e.target.classList.remove("open")});
+const save=()=>{settings={theme:$("#setTheme").value,sound:$("#setSound").checked,vol:+$("#setVol").value};store.set("settings",settings);applyTheme()};
+["setTheme","setSound","setVol"].forEach(id=>$("#"+id).addEventListener("change",save));
+$("#testSound").onclick=()=>{save();click()}}
+/* zakładki */
+const TABS=[];
+function tab(id,label,render){TABS.push({id,label,render})}
+function buildNav(){const nav=$("#nav"),main=$("#main");TABS.forEach((t,i)=>{const b=document.createElement("button");b.textContent=t.label;b.dataset.tab=t.id;b.onclick=()=>showTab(t.id);nav.appendChild(b);const s=document.createElement("section");s.className="tab";s.id="tab-"+t.id;main.appendChild(s)});showTab(TABS[0].id)}
+function showTab(id){$$("#nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));$$("section.tab").forEach(s=>s.classList.toggle("active",s.id==="tab-"+id));const t=TABS.find(x=>x.id===id);const el=$("#tab-"+id);if(t&&!el.dataset.done){t.render(el);el.dataset.done="1"}window.scrollTo({top:0})}
+function selOpts(arr,sel){return arr.map(o=>{const v=Array.isArray(o)?o[0]:o,l=Array.isArray(o)?o[1]:o;return`<option value="${esc(v)}" ${String(v)===String(sel)?"selected":""}>${esc(l)}</option>`}).join("")}
+/* ===== 1. MIKSTURY ===== */
+const POTIONS=[
+["Speed","Szybkość","Sugar","3:00","8:00","Speed II 1:30","+20% szybkości (II: +40%)"],
+["Slowness","Spowolnienie","Fermented Spider Eye","1:30","4:00","Slowness IV 0:20","−15% szybkości (IV: −60%)"],
+["Strength","Siła","Blaze Powder","3:00","8:00","Strength II 1:30","+3 obrażeń (II: +6)"],
+["Weakness","Słabość","Fermented Spider Eye","1:30","4:00","—","−4 obrażeń wręcz"],
+["Regeneration","Regeneracja","Ghast Tear","0:45","2:00","Regeneration II 0:22","Leczy co 2,5 s (II: co 1,25 s)"],
+["Healing","Leczenie","Glistering Melon Slice","natychmiast","—","Healing II","Leczy 4 serca (II: 8 serc)"],
+["Harming","Obrażenia","Fermented Spider Eye","natychmiast","—","Harming II","Zadaje 6 HP (II: 12 HP)"],
+["Poison","Trucizna","Spider Eye","0:45","2:00","Poison II 0:21","Truje, nie zabija (min. 1 HP)"],
+["Fire Resistance","Odporność na ogień","Magma Cream","3:00","8:00","—","Niewrażliwość na ogień i lawę"],
+["Water Breathing","Oddychanie pod wodą","Pufferfish","3:00","8:00","—","Oddychanie pod wodą"],
+["Night Vision","Widzenie w ciemności","Golden Carrot","3:00","8:00","—","Jasne widzenie w ciemności"],
+["Invisibility","Niewidzialność","Fermented Spider Eye","3:00","8:00","—","Niewidzialność (zbroja widoczna)"],
+["Leaping","Skakanie","Rabbit's Foot","3:00","8:00","Leaping II 1:30","Wyższy skok (II: jeszcze wyższy)"],
+["Slow Falling","Powolne opadanie","Phantom Membrane","1:30","4:00","—","Powolne opadanie, brak obrażeń od upadku"],
+["Turtle Master","Mistrz żółwia","Turtle Shell","0:20","0:40","II 0:20","Resistance III + Slowness IV (II: Resistance IV + Slowness VI)"],
+["Luck","Szczęście","— (tylko z handlu/lootu)","5:00","—","—","Więcej szczęścia przy łowieniu i loocie"]];
+tab("mikstury","🧪 Mikstury",el=>{
+el.innerHTML=`<div class="card"><h2>🧪 Mikstury</h2>
+<label>Mikstura</label><select id="potSel">${selOpts(POTIONS.map((p,i)=>[i,p[0]+" ("+p[1]+")"]),0)}</select>
+<div class="row"><div><label>Wariant</label><select id="potVar"><option value="base">Bazowa</option><option value="long">Wydłużona (Redstone)</option><option value="strong">Wzmocniona (Glowstone Dust)</option></select></div>
+<div><label>Forma</label><select id="potForm"><option value="drink">Do picia</option><option value="splash">Splash (rzucana)</option><option value="lingering">Lingering (chmura)</option></select></div></div>
+<div id="potOut"></div></div>`;
+const upd=()=>{const p=POTIONS[+$("#potSel").value],v=$("#potVar").value,f=$("#potForm").value;
+const corrupt=["Slowness","Weakness","Harming","Invisibility"].includes(p[0]);
+const baseIng=corrupt?(p[0]==="Weakness"?"Water Bottle":"Potion of Healing / Poison / Night Vision / Speed / Leaping"):"Awkward Potion";
+const dur=v==="long"?p[4]:v==="strong"?p[5]:p[3];
+let steps=[];
+if(p[0]==="Weakness")steps=["Napełnij butelki wodą (Water Bottle) i włóż do Brewing Stand.","Dodaj Blaze Powder jako paliwo.","Włóż Fermented Spider Eye — powstaje Potion of Weakness."];
+else if(p[0]==="Luck")steps=["Tej mikstury nie da się uwarzyć — zdobywa się ją z handlu/lootu."];
+else{steps=["Napełnij 3 butelki wodą i włóż do Brewing Stand, dodaj Blaze Powder jako paliwo.","Włóż Nether Wart — powstaje Awkward Potion (baza większości mikstur)."];
+if(corrupt)steps.push("Najpierw uwarz miksturę bazową (np. Healing/Poison/Night Vision/Speed/Leaping), potem dodaj Fermented Spider Eye, żeby ją „zepsuć” w "+p[0]+".");
+else steps.push("Dodaj składnik: "+p[2]+" — powstaje Potion of "+p[0]+".");}
+if(v==="long"&&p[4]!=="—")steps.push("Dodaj Redstone Dust — wydłuża czas działania do "+p[4]+".");
+if(v==="strong"&&p[5]!=="—")steps.push("Dodaj Glowstone Dust — wzmacnia efekt: "+p[5]+".");
+if(f==="splash")steps.push("Dodaj Gunpowder — mikstura staje się Splash Potion (rzucana).");
+if(f==="lingering")steps.push("Dodaj Gunpowder (Splash), potem Dragon's Breath — powstaje Lingering Potion (chmura efektu).");
+$("#potOut").innerHTML=`<h3>${f==="splash"?"Splash ":f==="lingering"?"Lingering ":""}Potion of ${p[0]}</h3>
+<div class="kv"><span>Efekt</span><b>${p[6]}</b></div>
+<div class="kv"><span>Czas / moc</span><b>${dur}</b></div>
+<div class="kv"><span>Główny składnik</span><b>${p[2]}</b></div>
+<h3>Przepis krok po kroku</h3><ol class="steps">${steps.map(s=>`<li>${s}</li>`).join("")}</ol>
+<small class="hint">Jedno warzenie robi do 3 butelek naraz i trwa 20 sekund na krok.</small>`};
+["potSel","potVar","potForm"].forEach(id=>$("#"+id).onchange=upd);upd()});
+/* ===== 2. KOORDY ===== */
+tab("koordy","🧭 Koordy",el=>{
+let places=store.get("places",[]);
+el.innerHTML=`<div class="card"><h2>🧭 Koordy Overworld ↔ Nether</h2>
+<p class="muted">Wpisz koordy w jednym wymiarze — drugi przeliczy się sam (X i Z ×8 / ÷8, Y bez zmian).</p>
+<h3>Overworld</h3><div class="row3">
+<div><label>X</label><input id="owX" inputmode="decimal" placeholder="np. 2000"></div>
+<div><label>Y</label><input id="owY" inputmode="decimal" placeholder="np. 64"></div>
+<div><label>Z</label><input id="owZ" inputmode="decimal" placeholder="np. -800"></div></div>
+<h3>Nether</h3><div class="row3">
+<div><label>X</label><input id="neX" inputmode="decimal" placeholder="np. 250"></div>
+<div><label>Y</label><input id="neY" inputmode="decimal" placeholder="np. 64"></div>
+<div><label>Z</label><input id="neZ" inputmode="decimal" placeholder="np. -100"></div></div>
+<div style="margin-top:12px"><button class="btn ghost" id="copyOw">Kopiuj Overworld XYZ</button>
+<button class="btn ghost" id="copyNe">Kopiuj Nether XYZ</button></div>
+<h3>Zapisane miejsca</h3>
+<div class="row"><div><label>Nazwa miejsca</label><input id="placeName" placeholder="np. Baza"></div>
+<div><label>&nbsp;</label><button class="btn" id="savePlace">Zapisz miejsce (Overworld)</button></div></div>
+<div id="placeList"></div></div>`;
+const g=id=>parseFloat($("#"+id).value),set=(id,v)=>{$("#"+id).value=isFinite(v)?Math.round(v*100)/100:""};
+const fromOw=()=>{set("neX",g("owX")/8);set("neZ",g("owZ")/8);set("neY",g("owY"))};
+const fromNe=()=>{set("owX",g("neX")*8);set("owZ",g("neZ")*8);set("owY",g("neY"))};
+["owX","owY","owZ"].forEach(id=>$("#"+id).oninput=fromOw);
+["neX","neY","neZ"].forEach(id=>$("#"+id).oninput=fromNe);
+const copy=t=>{navigator.clipboard&&navigator.clipboard.writeText(t)};
+$("#copyOw").onclick=()=>copy(`${$("#owX").value} ${$("#owY").value} ${$("#owZ").value}`);
+$("#copyNe").onclick=()=>copy(`${$("#neX").value} ${$("#neY").value} ${$("#neZ").value}`);
+const drawPlaces=()=>{$("#placeList").innerHTML=places.length?places.map((p,i)=>`<div class="kv"><span><b>${esc(p.name)}</b> <span class="muted">OW ${p.x} ${p.y} ${p.z} • Nether ${Math.round(p.x/8)} ${p.y} ${Math.round(p.z/8)}</span></span><span><button class="btn ghost" data-load="${i}">Wczytaj</button><button class="btn danger" data-del="${i}">Usuń</button></span></div>`).join(""):'<p class="muted">Brak zapisanych miejsc.</p>';
+$$("#placeList [data-load]").forEach(b=>b.onclick=()=>{const p=places[+b.dataset.load];$("#owX").value=p.x;$("#owY").value=p.y;$("#owZ").value=p.z;fromOw()});
+$$("#placeList [data-del]").forEach(b=>b.onclick=()=>{places.splice(+b.dataset.del,1);store.set("places",places);drawPlaces()})};
+$("#savePlace").onclick=()=>{const name=$("#placeName").value.trim()||"Miejsce";places.push({name,x:g("owX")||0,y:g("owY")||0,z:g("owZ")||0});store.set("places",places);drawPlaces()};
+drawPlaces()});
+/* ===== XP pomocnicze ===== */
+function xpForLevel(l){if(l<=16)return l*l+6*l;if(l<=31)return 2.5*l*l-40.5*l+360;return 4.5*l*l-162.5*l+2220}
+function xpBetween(a,b){return Math.max(0,Math.round(xpForLevel(b)-xpForLevel(a)))}
+/* ===== 3. MOBY XP ===== */
+const MOBS=[["Ender Dragon","boss",12000],["Wither","boss",50],["Warden","boss",5],["Ravager","hostile",20],["Evoker","hostile",10],["Elder Guardian","hostile",10],["Guardian","hostile",10],["Blaze","hostile",10],["Enderman","hostile",5],["Creeper","hostile",5],["Zombie","hostile",5],["Skeleton","hostile",5],["Spider","hostile",5],["Witch","hostile",5],["Pillager","hostile",5],["Vindicator","hostile",5],["Hoglin","hostile",5],["Piglin Brute","hostile",20],["Wither Skeleton","hostile",5],["Ghast","hostile",5],["Magma Cube","hostile",4],["Slime","hostile",4],["Phantom","hostile",5],["Drowned","hostile",5],["Husk","hostile",5],["Stray","hostile",5],["Cave Spider","hostile",5],["Silverfish","hostile",5],["Endermite","hostile",3],["Piglin","neutral",5],["Zombified Piglin","neutral",5],["Wolf","neutral",3],["Iron Golem","neutral",0],["Cow","passive",3],["Pig","passive",3],["Sheep","passive",3],["Chicken","passive",3],["Rabbit","passive",3],["Horse","passive",3],["Villager","passive",0],["Squid","passive",3],["Cod","passive",3],["Salmon","passive",3],["Bat","passive",0],["Allay","passive",0]];
+tab("moby","👾 Moby XP",el=>{
+el.innerHTML=`<div class="card"><h2>👾 Moby i XP</h2>
+<div class="row"><div><label>Kategoria</label><select id="mobCat"><option value="">Wszystkie</option><option value="hostile">Wrogie</option><option value="neutral">Neutralne</option><option value="passive">Pasywne</option><option value="boss">Bossowie</option></select></div>
+<div><label>Sortowanie</label><select id="mobSort"><option value="desc">Najwięcej XP</option><option value="asc">Najmniej XP</option><option value="name">Nazwa A–Z</option></select></div></div>
+<div class="row"><div><label>Twój poziom</label><input id="mobFrom" type="number" value="0" min="0"></div>
+<div><label>Poziom docelowy</label><input id="mobTo" type="number" value="30" min="0"></div></div>
+<div id="mobOut"></div></div>`;
+const upd=()=>{const cat=$("#mobCat").value,sort=$("#mobSort").value,need=xpBetween(+$("#mobFrom").value||0,+$("#mobTo").value||0);
+let rows=MOBS.filter(m=>!cat||m[1]===cat);
+rows.sort((a,b)=>sort==="name"?a[0].localeCompare(b[0]):sort==="asc"?a[2]-b[2]:b[2]-a[2]);
+$("#mobOut").innerHTML=`<p>Potrzebujesz <b class="gold">${fmtFull(need)} XP</b>.</p><table><tr><th>Mob</th><th>Kategoria</th><th>XP / szt.</th><th>Ile zabić</th></tr>
+${rows.map(m=>`<tr><td>${m[0]}</td><td>${{hostile:"wrogi",neutral:"neutralny",passive:"pasywny",boss:"boss"}[m[1]]}</td><td>${m[2]}</td><td>${m[2]>0?fmtFull(Math.ceil(need/m[2])):"—"}</td></tr>`).join("")}</table>
+<small class="hint">XP bez dodatków za ekwipunek mobów; zwierzęta dają 1–3 XP (tu liczona górna wartość).</small>`};
+["mobCat","mobSort","mobFrom","mobTo"].forEach(id=>$("#"+id).oninput=upd);upd()});
+/* ===== 4. JEDZENIE ===== */
+const FOOD=[["Cooked Beef (Steak)",8,12.8],["Cooked Porkchop",8,12.8],["Cooked Mutton",6,9.6],["Cooked Salmon",6,9.6],["Cooked Chicken",6,7.2],["Cooked Rabbit",5,6],["Bread",5,6],["Baked Potato",5,6],["Golden Carrot",6,14.4],["Golden Apple",4,9.6],["Enchanted Golden Apple",4,9.6],["Cooked Cod",5,6],["Mushroom Stew",6,7.2],["Beetroot Soup",6,7.2],["Rabbit Stew",10,12],["Pumpkin Pie",8,4.8],["Cake (slice)",2,0.4],["Cookie",2,0.4],["Melon Slice",2,1.2],["Sweet Berries",2,0.4],["Glow Berries",2,0.4],["Apple",4,2.4],["Carrot",3,3.6],["Potato",1,0.6],["Beetroot",1,1.2],["Dried Kelp",1,0.6],["Honey Bottle",6,1.2],["Suspicious Stew",6,7.2],["Raw Beef",3,1.8],["Raw Porkchop",3,1.8],["Raw Chicken",2,1.2],["Rotten Flesh",4,0.8],["Spider Eye",2,3.2],["Chorus Fruit",4,2.4],["Poisonous Potato",2,1.2]];
+tab("jedzenie","🍖 Jedzenie",el=>{
+el.innerHTML=`<div class="card"><h2>🍖 Jedzenie</h2>
+<label>Sortuj po</label><select id="foodSort"><option value="hunger">Głód (najwięcej)</option><option value="sat">Nasycenie / leczenie (najwięcej)</option><option value="total">Głód + nasycenie</option><option value="name">Nazwa A–Z</option></select>
+<div id="foodOut"></div></div>`;
+const upd=()=>{const s=$("#foodSort").value;let rows=[...FOOD];
+rows.sort((a,b)=>s==="name"?a[0].localeCompare(b[0]):s==="sat"?b[2]-a[2]:s==="total"?(b[1]+b[2])-(a[1]+a[2]):b[1]-a[1]||b[2]-a[2]);
+$("#foodOut").innerHTML=`<table><tr><th>Jedzenie</th><th>Głód</th><th>Nasycenie</th><th>Leczenie*</th></tr>
+${rows.map(f=>`<tr><td>${f[0]}</td><td>${"🍗".repeat(Math.ceil(f[1]/2))} ${f[1]}</td><td>${f[2]}</td><td>${(f[2]/2).toFixed(1)} ❤</td></tr>`).join("")}</table>
+<small class="hint">*Przybliżone leczenie z nasycenia przy pełnym pasku głodu (saturation boost). Golden Apple daje dodatkowo Regeneration i Absorption.</small>`};
+$("#foodSort").onchange=upd;upd()});
+/* ===== 5. ENCHANTY ===== */
+const ENCH={sword:[["Sharpness",5,1,"dmg"],["Smite",5,1,"dmg"],["Bane of Arthropods",5,1,"dmg"],["Knockback",2,1,""],["Fire Aspect",2,2,""],["Looting",3,2,""],["Sweeping Edge",3,2,""],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+pickaxe:[["Efficiency",5,1,""],["Fortune",3,2,"fort"],["Silk Touch",1,4,"fort"],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+axe:[["Efficiency",5,1,""],["Sharpness",5,1,"dmg"],["Smite",5,1,"dmg"],["Bane of Arthropods",5,1,"dmg"],["Fortune",3,2,"fort"],["Silk Touch",1,4,"fort"],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+shovel:[["Efficiency",5,1,""],["Fortune",3,2,"fort"],["Silk Touch",1,4,"fort"],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+helmet:[["Protection",4,1,"prot"],["Fire Protection",4,1,"prot"],["Blast Protection",4,2,"prot"],["Projectile Protection",4,1,"prot"],["Respiration",3,2,""],["Aqua Affinity",1,2,""],["Thorns",3,4,""],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+chestplate:[["Protection",4,1,"prot"],["Fire Protection",4,1,"prot"],["Blast Protection",4,2,"prot"],["Projectile Protection",4,1,"prot"],["Thorns",3,4,""],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+leggings:[["Protection",4,1,"prot"],["Fire Protection",4,1,"prot"],["Blast Protection",4,2,"prot"],["Projectile Protection",4,1,"prot"],["Swift Sneak",3,4,""],["Thorns",3,4,""],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+boots:[["Protection",4,1,"prot"],["Fire Protection",4,1,"prot"],["Blast Protection",4,2,"prot"],["Projectile Protection",4,1,"prot"],["Feather Falling",4,1,""],["Depth Strider",3,2,"water"],["Frost Walker",2,2,"water"],["Soul Speed",3,4,""],["Thorns",3,4,""],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+bow:[["Power",5,1,""],["Punch",2,2,""],["Flame",1,2,""],["Infinity",1,4,"mend"],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+crossbow:[["Quick Charge",3,1,""],["Multishot",1,2,"multi"],["Piercing",4,1,"multi"],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+trident:[["Impaling",5,2,""],["Loyalty",3,1,"riptide"],["Riptide",3,2,"riptide"],["Channeling",1,4,"riptide"],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+fishing:[["Luck of the Sea",3,2,""],["Lure",3,2,""],["Mending",1,2,"mend"],["Unbreaking",3,1,""]],
+mace:[["Density",5,1,"dmg"],["Breach",4,2,"dmg"],["Smite",5,1,"dmg"],["Bane of Arthropods",5,1,"dmg"],["Wind Burst",3,2,""],["Fire Aspect",2,2,""],["Mending",1,2,"mend"],["Unbreaking",3,1,""]]};
+const ITEM_PL={sword:"Miecz",pickaxe:"Kilof",axe:"Siekiera",shovel:"Łopata",helmet:"Hełm",chestplate:"Napierśnik",leggings:"Nogawice",boots:"Buty",bow:"Łuk",crossbow:"Kusza",trident:"Trójząb",fishing:"Wędka",mace:"Buława"};
+tab("enchanty","✨ Enchanty",el=>{
+el.innerHTML=`<div class="card"><h2>✨ Kalkulator enchantów (kowadło)</h2>
+<p class="muted">Wybierz item i zaznacz enchanty z książek. Poziom ustawiasz dużymi przyciskami − i +. Na dole zobaczysz najtańszą kolejność łączenia na kowadle krok po kroku, z kosztem każdego kroku w lvl EXP.</p>
+<label>Item</label><select id="enchItem">${selOpts(Object.keys(ENCH).map(k=>[k,ITEM_PL[k]]),"boots")}</select>
+<div id="enchList"></div><div id="enchOut"></div></div>`;
+const ROMAN=["","I","II","III","IV","V"];
+let chosen={},levels={};
+const drawList=()=>{const item=$("#enchItem").value;chosen={};levels={};
+ENCH[item].forEach(e=>levels[e[0]]=e[1]);
+$("#enchList").innerHTML=ENCH[item].map(e=>`<div class="enchRow">
+<input type="checkbox" data-ench="${e[0]}" aria-label="Wybierz ${e[0]}">
+<label class="enchName" style="margin:0;color:var(--text)">${e[0]} <span class="muted">(maks. ${ROMAN[e[1]]})</span></label>
+<div class="lvlBox"><button type="button" data-minus="${e[0]}" aria-label="Zmniejsz poziom ${e[0]}">−</button>
+<div class="lvlNum" data-lvlbox="${e[0]}">${ROMAN[e[1]]}<small>poziom ${e[1]}</small></div>
+<button type="button" data-plus="${e[0]}" aria-label="Zwiększ poziom ${e[0]}">+</button></div></div>`).join("");
+const refreshRow=name=>{const def=ENCH[item].find(e=>e[0]===name),lvl=levels[name];
+$(`#enchList [data-lvlbox="${name}"]`).innerHTML=`${ROMAN[lvl]}<small>poziom ${lvl}</small>`;
+$(`#enchList [data-minus="${name}"]`).disabled=lvl<=1;
+$(`#enchList [data-plus="${name}"]`).disabled=lvl>=def[1]};
+const setChosen=(name,on)=>{const def=ENCH[item].find(e=>e[0]===name);
+const box=$(`#enchList [data-ench="${name}"]`);box.checked=on;
+if(on){if(def[3])ENCH[item].filter(e=>e[3]===def[3]&&e[0]!==name).forEach(e=>{if(chosen[e[0]]!==undefined){delete chosen[e[0]];$(`#enchList [data-ench="${e[0]}"]`).checked=false}});
+chosen[name]=levels[name]}else delete chosen[name];calc()};
+$$("#enchList [data-ench]").forEach(c=>c.onchange=()=>setChosen(c.dataset.ench,c.checked));
+$$("#enchList [data-minus]").forEach(b=>b.onclick=()=>{const name=b.dataset.minus;if(levels[name]>1){levels[name]--;refreshRow(name);setChosen(name,true)}});
+$$("#enchList [data-plus]").forEach(b=>b.onclick=()=>{const name=b.dataset.plus,def=ENCH[item].find(e=>e[0]===name);if(levels[name]<def[1]){levels[name]++;refreshRow(name);setChosen(name,true)}});
+ENCH[item].forEach(e=>refreshRow(e[0]));calc()};
+function bestAnvil(books,itemName){
+const n=books.length,memo=new Map();
+const bookLabel=b=>"Książka: "+b.name+" "+ROMAN[b.lvl];
+function solve(mask,hasItem){
+const key=mask+"|"+(hasItem?1:0);if(memo.has(key))return memo.get(key);
+let out=new Map();
+if(mask===0){out.set(0,{cost:0,maxStep:0,steps:[],label:hasItem?itemName:""});memo.set(key,out);return out}
+const idxs=[];for(let i=0;i<n;i++)if(mask>>i&1)idxs.push(i);
+if(!hasItem&&idxs.length===1){out.set(0,{cost:0,maxStep:0,steps:[],label:bookLabel(books[idxs[0]])});memo.set(key,out);return out}
+for(let b=1;b<(1<<n);b++){if(b&~mask)continue;const a=mask^b;
+if(!hasItem&&a===0)continue;
+const leftMap=solve(a,hasItem),rightMap=solve(b,false);
+let enchCost=0;for(let i=0;i<n;i++)if(b>>i&1)enchCost+=books[i].cost;
+for(const [lpw,L] of leftMap)for(const [rpw,R] of rightMap){
+const step=enchCost+(Math.pow(2,lpw)-1)+(Math.pow(2,rpw)-1);
+const pw=Math.max(lpw,rpw)+1;
+const node={cost:L.cost+R.cost+step,maxStep:Math.max(L.maxStep,R.maxStep,step),
+steps:[...L.steps,...R.steps,{left:L.label,right:R.label,cost:step}],
+label:hasItem?itemName+" ("+idxs.map(i=>books[i].name+" "+ROMAN[books[i].lvl]).join(", ")+")":"Książka ("+idxs.map(i=>books[i].name+" "+ROMAN[books[i].lvl]).join(", ")+")"};
+const cur=out.get(pw);
+if(!cur||node.cost<cur.cost||(node.cost===cur.cost&&node.maxStep<cur.maxStep))out.set(pw,node)}}
+// odrzuc warianty zdominowane (wyzsza kara i nie taniej)
+const arr=[...out.entries()].sort((x,y)=>x[0]-y[0]);out=new Map();let bestCost=Infinity;
+for(const [pw,node] of arr){if(node.cost<bestCost){out.set(pw,node);bestCost=node.cost}}
+memo.set(key,out);return out}
+const finalMap=solve((1<<n)-1,true);
+let best=null;for(const node of finalMap.values())if(!best||node.cost<best.cost||(node.cost===best.cost&&node.maxStep<best.maxStep))best=node;
+return best}
+const calc=()=>{const item=$("#enchItem").value;
+const books=Object.entries(chosen).map(([name,lvl])=>{const def=ENCH[item].find(e=>e[0]===name);return{name,lvl,cost:def[2]*lvl}});
+if(!books.length){$("#enchOut").innerHTML='<p class="muted">Zaznacz enchanty, które chcesz nałożyć książkami — kolejność łączenia i koszty w lvl pokażą się tutaj.</p>';return}
+const res=bestAnvil(books,ITEM_PL[item]);
+let seqCost=0,seqPw=0;books.forEach(bk=>{seqCost+=bk.cost+(Math.pow(2,seqPw)-1);seqPw++});
+const maxStep=res.maxStep;
+$("#enchOut").innerHTML=`<div class="kv"><span>Łączny koszt (najtańsza kolejność)</span><b class="big gold">${res.cost} lvl</b></div>
+<div class="kv"><span>Najdroższy krok</span><b class="${maxStep>=40?"bad":""}">${maxStep} lvl</b></div>
+${books.length>1?`<div class="kv"><span>Łączenie po kolei, jedna książka naraz</span><b>${seqCost} lvl</b></div>
+<div class="kv"><span>Oszczędność najlepszej kolejności</span><b class="good">${Math.max(0,seqCost-res.cost)} lvl</b></div>`:""}
+${maxStep>=40?'<p class="bad"><b>⚠️ Too Expensive!</b> Krok za 40+ lvl nie przejdzie na kowadle w survivalu (tryb kreatywny pomija ten limit).</p>':""}
+<h3>Kolejność nakładania na kowadle — krok po kroku</h3>
+<p class="muted">W każdym kroku: lewy slot kowadła + prawy slot kowadła. Koszt kroku to tyle poziomów EXP musisz mieć i zapłacisz.</p>
+${res.steps.map((st,i)=>`<div class="enchStep${st.cost>=40?" tooExp":""}"><div class="no">${i+1}</div>
+<div class="what"><b>${esc(st.left)}</b> &nbsp;+&nbsp; <b>${esc(st.right)}</b></div>
+<div class="cost">${st.cost} lvl<small>koszt kroku (EXP)</small></div></div>`).join("")}
+<small class="hint">Koszt książki = mnożnik enchantu × poziom. Kara za wcześniejsze prace (prior work) rośnie z każdym łączeniem tego samego itemu/książki, dlatego łączenie książek ze sobą przed nałożeniem na item zwykle wychodzi taniej. Zakładamy świeży item i świeże książki, bez zmiany nazwy.</small>`};
+$("#enchItem").onchange=drawList;drawList()});
+/* ===== 7. VILLAGERZY ===== */
+const VILLAGERS=[
+["Farmer (rolnik)","Composter","Kupuje: Wheat, Potato, Carrot, Beetroot","Sprzedaje: Bread, Pumpkin Pie, Apple, Cookies","Kupuje: Pumpkin, Melon","Sprzedaje: Cake, Suspicious Stew","Sprzedaje: Golden Carrot, Glistering Melon Slice"],
+["Librarian (bibliotekarz)","Lectern","Sprzedaje: zaklętą książkę (losowy enchant), Bookshelf","Sprzedaje: Lantern, Glass","Kupuje: Ink Sac, Book","Sprzedaje: Clock, Compass","Sprzedaje: Name Tag"],
+["Cleric (kleryk)","Brewing Stand","Kupuje: Rotten Flesh","Sprzedaje: Redstone, Lapis Lazuli","Kupuje: Gold Ingot, Rabbit's Foot","Sprzedaje: Glowstone, Glass Bottle","Kupuje: Ender Pearl; sprzedaje: Bottle o' Enchanting"],
+["Armorer (płatnerz)","Blast Furnace","Kupuje: Coal, Iron Ingot","Sprzedaje: Iron Helmet/Chestplate/Leggings/Boots","Kupuje: Lava Bucket, Diamond","Sprzedaje: dzwon (Bell)","Sprzedaje: Diamond Helmet/Chestplate/Leggings/Boots (zaklęte)"],
+["Weaponsmith (płatnerz broni)","Grindstone","Kupuje: Coal, Iron Ingot","Sprzedaje: Iron Axe, Bell","Kupuje: Flint","Sprzedaje: Diamond Axe (zaklęty)","Sprzedaje: Diamond Sword (zaklęty)"],
+["Toolsmith (kowal narzędzi)","Smithing Table","Kupuje: Coal, Iron Ingot","Sprzedaje: Iron Shovel/Pickaxe/Axe/Hoe, Bell","Kupuje: Flint, Diamond","Sprzedaje: Diamond Shovel/Pickaxe/Axe/Hoe (zaklęte)","Sprzedaje: zaklęte narzędzia diamentowe"],
+["Butcher (rzeźnik)","Smoker","Kupuje: Raw Chicken, Raw Porkchop, Raw Rabbit","Sprzedaje: Rabbit Stew","Kupuje: Coal","Sprzedaje: Cooked Porkchop, Cooked Chicken","Kupuje: Dried Kelp Block; sprzedaje: Sweet Berries"],
+["Leatherworker (garbarz)","Cauldron","Kupuje: Leather","Sprzedaje: Leather Leggings, Leather Cap","Kupuje: Flint","Sprzedaje: Leather Chestplate, Leather Boots","Sprzedaje: Saddle, Leather Horse Armor"],
+["Fletcher (łucznik)","Fletching Table","Kupuje: Stick, Flint","Sprzedaje: Arrow, Bow","Kupuje: String","Sprzedaje: Crossbow","Sprzedaje: zaklęty Bow/Crossbow, Tipped Arrow"],
+["Fisherman (rybak)","Barrel","Kupuje: String, Coal","Sprzedaje: Bucket of Cod, Cooked Cod","Kupuje: Raw Cod, Raw Salmon","Sprzedaje: zaklętą Fishing Rod","Sprzedaje: zaklętą Fishing Rod (lepszą)"],
+["Shepherd (pasterz)","Loom","Kupuje: Wool","Sprzedaje: Shears","Kupuje: Dye","Sprzedaje: Bed, Banner","Sprzedaje: Painting"],
+["Mason (kamieniarz)","Stonecutter","Kupuje: Clay Ball","Sprzedaje: Brick","Kupuje: Stone","Sprzedaje: Polished Granite/Diorite/Andesite","Sprzedaje: Quartz Block/Pillar, Terracotta"],
+["Cartographer (kartograf)","Cartography Table","Kupuje: Paper","Sprzedaje: Empty Map","Kupuje: Glass Pane","Sprzedaje: Ocean Explorer Map, Woodland Explorer Map","Sprzedaje: Item Frame, Banner Pattern (Globe)"]];
+tab("villagerzy","🧑‍🌾 Villagerzy",el=>{
+el.innerHTML=`<div class="card"><h2>🧑‍🌾 Villagerzy — handel</h2>
+<label>Zawód</label><select id="vilSel">${selOpts(VILLAGERS.map((v,i)=>[i,v[0]]),1)}</select>
+<div id="vilOut"></div>
+<h3>Ceny zaklętych książek u bibliotekarza</h3>
+<p>Książka kosztuje od <b>5 do 64 emeraldów</b> zależnie od enchantu i poziomu: cena bazowa to losowo 2–5 emeraldów × poziom enchantu (rzadkie enchanty jak Mending liczą się podwójnie), maks. 64. Po wyleczeniu zombie villagera ceny spadają nawet do 1 emeralda.</p></div>`;
+const upd=()=>{const v=VILLAGERS[+$("#vilSel").value];const lv=["Novice","Apprentice","Journeyman","Expert","Master"];
+$("#vilOut").innerHTML=`<div class="kv"><span>Blok pracy</span><b>${v[1]}</b></div>
+<table><tr><th>Poziom</th><th>Oferty</th></tr>${lv.map((l,i)=>`<tr><td>${i+1}. ${l}</td><td>${v[2+i]}</td></tr>`).join("")}</table>`};
+$("#vilSel").onchange=upd;upd()});
+/* ===== 8. KALKULATOR XP ===== */
+tab("xp","⭐ Kalkulator XP",el=>{
+el.innerHTML=`<div class="card"><h2>⭐ Kalkulator XP</h2>
+<div class="row"><div><label>Z poziomu</label><input id="xpFrom" type="number" value="0" min="0"></div>
+<div><label>Na poziom</label><input id="xpTo" type="number" value="30" min="0"></div></div>
+<div id="xpOut"></div>
+<h3>Odwrotnie: ile poziomów za XP?</h3>
+<div class="row"><div><label>Twój poziom</label><input id="xpLvl" type="number" value="0" min="0"></div>
+<div><label>Ilość punktów XP</label><input id="xpPts" type="number" value="1395" min="0"></div></div>
+<div id="xpOut2"></div></div>`;
+const upd=()=>{const a=+$("#xpFrom").value||0,b=+$("#xpTo").value||0,need=xpBetween(a,b);
+$("#xpOut").innerHTML=`<div class="kv"><span>Potrzebne XP</span><b class="big gold">${fmtFull(need)}</b></div>
+<div class="kv"><span>Butelki z XP (śr. 7 XP)</span><b>≈ ${fmtFull(Math.ceil(need/7))}</b></div>
+<div class="kv"><span>Zombie/Skeletony (5 XP)</span><b>${fmtFull(Math.ceil(need/5))}</b></div>
+<div class="kv"><span>Blaze/Endermany* (10/5 XP)</span><b>${fmtFull(Math.ceil(need/10))} Blaze</b></div>
+<div class="kv"><span>Łączne XP do poziomu ${b}</span><b>${fmtFull(Math.round(xpForLevel(b)))}</b></div>`;
+let lvl=+$("#xpLvl").value||0,pts=+$("#xpPts").value||0;let total=xpForLevel(lvl)+pts;let nl=lvl;while(xpForLevel(nl+1)<=total)nl++;
+$("#xpOut2").innerHTML=`<p>Z poziomu <b>${lvl}</b> po dodaniu <b>${fmtFull(pts)} XP</b> będziesz mieć poziom <b class="gold">${nl}</b>.</p>`};
+["xpFrom","xpTo","xpLvl","xpPts"].forEach(id=>$("#"+id).oninput=upd);upd()});
+/* ===== 9. RUDY I Y ===== */
+const ORES=[["Diamond Ore","Overworld","−64 … 16","najlepiej Y = −59 (deepslate, jaskinie)"],["Ancient Debris","Nether","8 … 22","najlepiej Y = 15"],["Gold Ore","Overworld","−64 … 32","najlepiej Y = −16; w badlands do Y = 256"],["Nether Gold Ore","Nether","10 … 117","cały Nether"],["Iron Ore","Overworld","−24 … 56 i 80 … 320","szczyty gór Y ≈ 232"],["Coal Ore","Overworld","0 … 320","najlepiej Y = 96"],["Copper Ore","Overworld","−16 … 112","najlepiej Y = 48"],["Redstone Ore","Overworld","−64 … 15","najlepiej Y = −59"],["Lapis Lazuli Ore","Overworld","−64 … 64","najlepiej Y = 0 (ukryta ruda)"],["Emerald Ore","Overworld","−16 … 320","góry, najlepiej Y ≈ 232"],["Nether Quartz Ore","Nether","10 … 117","cały Nether"],["Amethyst Geode","Overworld","−58 … 30","pod ziemią, pod oceanami"]];
+tab("rudy","⛏️ Rudy i Y",el=>{
+el.innerHTML=`<div class="card"><h2>⛏️ Rudy i poziomy Y</h2>
+<div class="row"><div><label>Wymiar</label><select id="oreDim"><option value="">Wszystkie</option><option>Overworld</option><option>Nether</option></select></div>
+<div><label>Sortowanie</label><select id="oreSort"><option value="name">Nazwa A–Z</option><option value="deep">Najgłębiej najpierw</option></select></div></div>
+<div id="oreOut"></div></div>`;
+const upd=()=>{const d=$("#oreDim").value;let rows=ORES.filter(o=>!d||o[1]===d);
+rows.sort((a,b)=>$("#oreSort").value==="deep"?(parseInt(a[2].replace("−","-"))||0)-(parseInt(b[2].replace("−","-"))||0):a[0].localeCompare(b[0]));
+$("#oreOut").innerHTML=`<table><tr><th>Ruda</th><th>Wymiar</th><th>Poziomy Y</th><th>Wskazówka</th></tr>
+${rows.map(o=>`<tr><td>${o[0]}</td><td>${o[1]}</td><td>${o[2]}</td><td>${o[3]}</td></tr>`).join("")}</table>
+<small class="hint">Wartości dla Java Edition 1.18+ (nowa generacja świata).</small>`};
+["oreDim","oreSort"].forEach(id=>$("#"+id).onchange=upd);upd()});
+/* ===== 10. BEACON ===== */
+tab("beacon","🔆 Beacon",el=>{
+el.innerHTML=`<div class="card"><h2>🔆 Beacon — piramida</h2>
+<label>Poziom piramidy</label><select id="beaLvl">${selOpts([1,2,3,4].map(n=>[n,"Poziom "+n]),4)}</select>
+<label>Materiał bloków</label><select id="beaMat">${selOpts(["Iron Block","Gold Block","Emerald Block","Diamond Block","Netherite Block"],"Iron Block")}</select>
+<div id="beaOut"></div></div>`;
+const upd=()=>{const lvl=+$("#beaLvl").value,mat=$("#beaMat").value;
+let blocks=0;for(let i=1;i<=lvl;i++){const s=2*i+1;blocks+=s*s}
+const effects=["Speed albo Haste","Speed/Haste + Resistance albo Jump Boost","poprzednie + Strength","wszystkie + Regeneration jako efekt drugorzędny"];
+$("#beaOut").innerHTML=`<div class="kv"><span>Bloki piramidy</span><b class="big gold">${blocks}× ${mat}</b></div>
+<div class="kv"><span>Sztabki/klejnoty na bloki</span><b>${fmtFull(blocks*9)}</b></div>
+<div class="kv"><span>Zasięg efektu</span><b>${10+lvl*10} bloków</b></div>
+<div class="kv"><span>Czas trwania</span><b>${9+lvl} s (odświeżany co 4 s)</b></div>
+<div class="kv"><span>Dostępne efekty</span><b>${effects[lvl-1]}</b></div>
+<p class="muted">Warstwy od góry: ${Array.from({length:lvl},(_,i)=>{const s=2*(i+1)+1;return s+"×"+s}).join(", ")}. Beacon musi widzieć niebo (przezroczyste bloki nad nim są OK).</p>`};
+["beaLvl","beaMat"].forEach(id=>$("#"+id).onchange=upd);upd()});
+/* ===== tekstury z gry (oryginalne pliki vanilla przez CDN) ===== */
+const TEX="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.21.4/assets/minecraft/textures/";
+const texCache={};
+function loadTex(path){if(!texCache[path])texCache[path]=new Promise(res=>{const img=new Image();img.crossOrigin="anonymous";img.onload=()=>res(img);img.onerror=()=>res(null);img.src=TEX+path});return texCache[path]}
+function tintedTex(img,color){const c=document.createElement("canvas");c.width=img.naturalWidth;c.height=img.naturalHeight;const x=c.getContext("2d");x.drawImage(img,0,0);x.globalCompositeOperation="multiply";x.fillStyle=color;x.fillRect(0,0,c.width,c.height);x.globalCompositeOperation="destination-in";x.drawImage(img,0,0);return c}
+function drawCrop(x,img,sx,sy,sw,sh,dx,dy,scale,flip){x.save();x.imageSmoothingEnabled=false;if(flip){x.translate((dx+sw)*scale,dy*scale);x.scale(-scale,scale);x.drawImage(img,sx,sy,sw,sh,0,0,sw,sh)}else x.drawImage(img,sx,sy,sw,sh,dx*scale,dy*scale,sw*scale,sh*scale);x.restore()}
+/* ===== 11. TRIMY ===== */
+const TRIM_PATTERNS=[["Sentry","Pillager Outpost","sentry"],["Dune","Desert Pyramid","dune"],["Coast","Shipwreck","coast"],["Wild","Jungle Temple","wild"],["Ward","Ancient City","ward"],["Eye","Stronghold","eye"],["Vex","Woodland Mansion","vex"],["Tide","Ocean Monument (Elder Guardian)","tide"],["Snout","Bastion Remnant","snout"],["Rib","Nether Fortress","rib"],["Spire","End City","spire"],["Wayfinder","Trail Ruins","wayfinder"],["Shaper","Trail Ruins","shaper"],["Silence","Ancient City","silence"],["Raiser","Trail Ruins","raiser"],["Host","Trail Ruins","host"],["Flow","Trial Chambers (Ominous Vault)","flow"],["Bolt","Trial Chambers (Vault)","bolt"]];
+const TRIM_MATS=[["Iron Ingot","#d8d8d8","iron"],["Copper Ingot","#e07a4a","copper"],["Gold Ingot","#f7d154","gold"],["Lapis Lazuli","#2b4fd8","lapis"],["Emerald","#2ecc71","emerald"],["Diamond","#5ff2e0","diamond"],["Netherite Ingot","#5a4a42","netherite"],["Redstone Dust","#e02b20","redstone"],["Amethyst Shard","#b07fe8","amethyst"],["Quartz","#f2ead8","quartz"],["Resin Brick","#e08a2e","resin"]];
+const ARMOR_SETS=[["Netherite","netherite","netherite"],["Diamond","diamond","diamond"],["Iron","iron","iron"],["Gold","golden","gold"],["Chainmail","chainmail","chainmail"],["Leather","leather","leather"],["Turtle Shell","turtle",null]];
+tab("trimy","👕 Trimy",el=>{
+el.innerHTML=`<div class="card"><h2>👕 Generator trimów na zbroję</h2>
+<div class="row3"><div><label>Zestaw zbroi</label><select id="trimArmor">${selOpts(ARMOR_SETS.map((a,i)=>[i,a[0]]),0)}</select></div>
+<div><label>Wzór trimu</label><select id="trimPat">${selOpts(TRIM_PATTERNS.map((p,i)=>[i,p[0]]),13)}</select></div>
+<div><label>Materiał trimu</label><select id="trimMat">${selOpts(TRIM_MATS.map((m,i)=>[i,m[0]]),2)}</select></div></div>
+<div class="trimPrev" id="trimPrev"></div><div id="trimIcons" class="trimIcons"></div><div id="trimOut"></div>
+<button class="btn" id="trimRand">🎲 Losuj zestaw</button>
+<button class="btn ghost" id="trimCopy">Kopiuj komendy /give</button></div>`;
+let token=0;
+const upd=async()=>{const my=++token;
+const armor=ARMOR_SETS[+$("#trimArmor").value],pat=TRIM_PATTERNS[+$("#trimPat").value],mat=TRIM_MATS[+$("#trimMat").value];
+$("#trimOut").innerHTML=`<div class="kv"><span>Zestaw</span><b>${armor[0]} + ${pat[0]} trim (${mat[0]})</b></div>
+<div class="kv"><span>Gdzie znaleźć szablon</span><b>${pat[1]}</b></div>
+<p class="muted">Na Smithing Table: szablon + część zbroi + ${mat[0]}. Szablon można kopiować: 7× Diamond + szablon + blok materiału szablonu. Podgląd używa oryginalnych tekstur z gry.</p>`;
+const parts=["helmet","chestplate","leggings","boots"];
+const partPL={helmet:"Hełm",chestplate:"Napierśnik",leggings:"Nogawice",boots:"Buty"};
+if(!armor[2]){$("#trimPrev").innerHTML='<div class="texFallback">Turtle Shell to tylko hełm — podgląd poniżej.</div>';
+$("#trimIcons").innerHTML=`<figure><canvas class="pixel" width="96" height="96" data-icon="helmet"></canvas><figcaption>Turtle Helmet + ${pat[0]} (${mat[0]})</figcaption></figure>`}
+else{$("#trimPrev").innerHTML='<canvas class="pixel" id="trimCanvas" width="128" height="256" style="width:160px;height:320px;background:linear-gradient(#3a2e22,#241c14);border:2px solid var(--border);border-radius:10px" role="img" aria-label="Podgląd zbroi z trimem"></canvas>';
+$("#trimIcons").innerHTML=parts.map(p=>`<figure><canvas class="pixel" width="64" height="64" data-icon="${p}"></canvas><figcaption>${partPL[p]}</figcaption></figure>`).join("")}
+const [layer1,layer2,trim1,trim2]=armor[2]?await Promise.all([
+loadTex("entity/equipment/humanoid/"+armor[2]+".png"),
+loadTex("entity/equipment/humanoid_leggings/"+armor[2]+".png"),
+loadTex("trims/entity/humanoid/"+pat[2]+".png"),
+loadTex("trims/entity/humanoid_leggings/"+pat[2]+".png")]):[null,null,null,null];
+if(my!==token)return;
+const cv=$("#trimCanvas");
+if(cv){if(layer1&&layer2&&trim1&&trim2){const x=cv.getContext("2d"),S=8;
+const t1=tintedTex(trim1,mat[1]),t2=tintedTex(trim2,mat[1]);
+const front=(img,sx,sy,w,h,dx,dy,flip)=>drawCrop(x,img,sx,sy,w,h,dx,dy,S,flip);
+// nogawice (warstwa 2) + trim nogawic
+front(layer2,8,20,4,12,4,20);front(layer2,8,20,4,12,8,20,true);
+front(t2,8,20,4,12,4,20);front(t2,8,20,4,12,8,20,true);
+// buty (dol nogi, warstwa 1) + trim
+front(layer1,8,28,4,4,4,28);front(layer1,8,28,4,4,8,28,true);
+front(t1,8,28,4,4,4,28);front(t1,8,28,4,4,8,28,true);
+// napierśnik i ręce (warstwa 1) + trim
+front(layer1,44,20,4,12,0,8);front(layer1,44,20,4,12,12,8,true);front(layer1,20,20,8,12,4,8);
+front(t1,44,20,4,12,0,8);front(t1,44,20,4,12,12,8,true);front(t1,20,20,8,12,4,8);
+// hełm + trim
+front(layer1,8,8,8,8,4,0);front(t1,8,8,8,8,4,0);
+}else $("#trimPrev").innerHTML=`<div class="texFallback">${armor[0]} + ${pat[0]} trim (${mat[0]})<br>Nie udało się pobrać tekstur z gry — sprawdź połączenie.</div>`}
+for(const fig of $$("#trimIcons [data-icon]")){const p=fig.dataset.icon;
+const [base,ov]=await Promise.all([loadTex("item/"+armor[1]+"_"+p+".png"),loadTex("trims/items/"+p+"_trim.png")]);
+if(my!==token)return;
+const x=fig.getContext("2d");x.imageSmoothingEnabled=false;
+if(base){x.drawImage(base,0,0,fig.width,fig.height);if(ov)x.drawImage(tintedTex(ov,mat[1]),0,0,fig.width,fig.height)}
+else{x.fillStyle=mat[1];x.font="11px sans-serif";x.textAlign="center";x.fillText(armor[0]+" "+p,fig.width/2,fig.height/2)}}};
+["trimArmor","trimPat","trimMat"].forEach(id=>$("#"+id).onchange=upd);
+$("#trimRand").onclick=()=>{$("#trimArmor").value=Math.floor(Math.random()*ARMOR_SETS.length);$("#trimPat").value=Math.floor(Math.random()*TRIM_PATTERNS.length);$("#trimMat").value=Math.floor(Math.random()*TRIM_MATS.length);upd()};
+$("#trimCopy").onclick=()=>{const armor=ARMOR_SETS[+$("#trimArmor").value],pat=TRIM_PATTERNS[+$("#trimPat").value][2],mat=TRIM_MATS[+$("#trimMat").value][2];
+const parts=armor[2]?["helmet","chestplate","leggings","boots"]:["helmet"];
+const cmds=parts.map(p=>`/give @p minecraft:${armor[1]}_${p}[minecraft:trim={pattern:"minecraft:${pat}",material:"minecraft:${mat}"}]`).join("\n");
+navigator.clipboard&&navigator.clipboard.writeText(cmds);alert("Skopiowano komendy /give")};
+upd()});
+/* ===== 12. BANNERY ===== */
+const MC_COLORS=[["White","#f9fffe"],["Orange","#f9801d"],["Magenta","#c74ebd"],["Light Blue","#3ab3da"],["Yellow","#fed83d"],["Lime","#80c71f"],["Pink","#f38baa"],["Gray","#474f52"],["Light Gray","#9d9d97"],["Cyan","#169c9c"],["Purple","#8932b8"],["Blue","#3c44aa"],["Brown","#835432"],["Green","#5e7c16"],["Red","#b02e26"],["Black","#1d1d21"]];
+const BANNER_PATTERNS=[["stripe_bottom","Stripe Bottom (pas dół)"],["stripe_top","Stripe Top (pas góra)"],["stripe_left","Stripe Left (pas lewo)"],["stripe_right","Stripe Right (pas prawo)"],["stripe_center","Stripe Center (pas środek pion)"],["stripe_middle","Stripe Middle (pas środek poziom)"],["stripe_downright","Stripe Downright (przekątna ↘)"],["stripe_downleft","Stripe Downleft (przekątna ↙)"],["small_stripes","Small Stripes (małe paski)"],["cross","Cross (X)"],["straight_cross","Straight Cross (+)"],["diagonal_left","Diagonal Left"],["diagonal_right","Diagonal Right"],["diagonal_up_left","Diagonal Up Left"],["diagonal_up_right","Diagonal Up Right"],["half_vertical","Half Vertical (połowa lewo)"],["half_vertical_right","Half Vertical Right (połowa prawo)"],["half_horizontal","Half Horizontal (połowa góra)"],["half_horizontal_bottom","Half Horizontal Bottom (połowa dół)"],["square_bottom_left","Square Bottom Left"],["square_bottom_right","Square Bottom Right"],["square_top_left","Square Top Left"],["square_top_right","Square Top Right"],["triangle_bottom","Triangle Bottom"],["triangle_top","Triangle Top"],["triangles_bottom","Triangles Bottom"],["triangles_top","Triangles Top"],["circle","Circle (koło)"],["rhombus","Rhombus (romb)"],["border","Border (ramka)"],["curly_border","Curly Border (ozdobna ramka)"],["bricks","Bricks (cegły)"],["gradient","Gradient"],["gradient_up","Gradient Up"],["creeper","Creeper Charge"],["skull","Skull Charge"],["flower","Flower Charge"],["mojang","Thing (Mojang)"],["globe","Globe"],["piglin","Piglin"],["flow","Flow"],["guster","Guster"]];
+tab("bannery","🚩 Bannery",el=>{
+let base=15,layers=[],token=0;
+el.innerHTML=`<div class="card"><h2>🚩 Generator bannerów</h2>
+<label>Kolor bazowy banneru</label><div id="banBase"></div>
+<div class="bannerPrev" id="banPrev"></div>
+<div class="row"><div><label>Wzór warstwy</label><select id="banPat">${selOpts(BANNER_PATTERNS.map((p,i)=>[i,p[1]]),34)}</select></div>
+<div><label>Kolor warstwy</label><select id="banCol">${selOpts(MC_COLORS.map((c,i)=>[i,c[0]]),0)}</select></div></div>
+<button class="btn" id="banAdd">Dodaj warstwę</button>
+<button class="btn ghost" id="banRand">🎲 Losuj</button>
+<button class="btn ghost" id="banPreset">Preset: Piracki</button>
+<button class="btn danger" id="banClear">Wyczyść warstwy</button>
+<div id="banLayers"></div><div id="banOut"></div>
+<button class="btn" id="banCopy">Kopiuj komendę /give</button></div>`;
+$("#banBase").innerHTML=MC_COLORS.map((c,i)=>`<span class="swatch" data-base="${i}" title="${c[0]}" style="background:${c[1]}"></span>`).join("");
+$$("#banBase .swatch").forEach(sw=>sw.onclick=()=>{base=+sw.dataset.base;upd()});
+const upd=async()=>{const my=++token;
+$("#banPrev").innerHTML='<canvas class="pixel" id="banCanvas" width="160" height="320" style="width:150px;height:300px;border:2px solid var(--border);border-radius:6px" role="img" aria-label="Podgląd banneru"></canvas>';
+$("#banLayers").innerHTML=layers.length?`<h3>Warstwy (${layers.length}/6)</h3>`+layers.map((l,i)=>`<div class="kv"><span>${i+1}. ${BANNER_PATTERNS[l.pat][1]} — ${MC_COLORS[l.col][0]}</span><span><button class="btn ghost" data-up="${i}">↑</button><button class="btn ghost" data-down="${i}">↓</button><button class="btn danger" data-del="${i}">Usuń</button></span></div>`).join(""):'<p class="muted">Brak warstw — dodaj pierwszą.</p>';
+$$("#banLayers [data-del]").forEach(b=>b.onclick=()=>{layers.splice(+b.dataset.del,1);upd()});
+$$("#banLayers [data-up]").forEach(b=>b.onclick=()=>{const i=+b.dataset.up;if(i>0)[layers[i-1],layers[i]]=[layers[i],layers[i-1]];upd()});
+$$("#banLayers [data-down]").forEach(b=>b.onclick=()=>{const i=+b.dataset.down;if(i<layers.length-1)[layers[i+1],layers[i]]=[layers[i],layers[i+1]];upd()});
+$("#banOut").innerHTML=`<h3>Kroki na krośnie (Loom)</h3><ol class="steps"><li>Weź ${MC_COLORS[base][0]} Banner.</li>${layers.map(l=>`<li>Dodaj wzór „${BANNER_PATTERNS[l.pat][1]}” barwnikiem ${MC_COLORS[l.col][0]} Dye.</li>`).join("")}</ol>
+<p class="muted">Podgląd używa oryginalnych tekstur bannerów z gry.</p>`;
+const imgs=await Promise.all([loadTex("entity/banner/base.png"),...layers.map(l=>loadTex("entity/banner/"+BANNER_PATTERNS[l.pat][0]+".png"))]);
+if(my!==token)return;
+const cv=$("#banCanvas");if(!cv)return;
+if(imgs.some(i=>!i)){$("#banPrev").innerHTML=`<div class="texFallback" style="background:${MC_COLORS[base][1]};color:#222">${MC_COLORS[base][0]} Banner${layers.length?" + "+layers.map(l=>BANNER_PATTERNS[l.pat][1]+" ("+MC_COLORS[l.col][0]+")").join(", "):""}<br>Nie udało się pobrać tekstur z gry — sprawdź połączenie.</div>`;return}
+const x=cv.getContext("2d");x.imageSmoothingEnabled=false;
+// przód flagi w teksturze banneru: x=1,y=1, 20x40
+drawCrop(x,tintedTex(imgs[0],MC_COLORS[base][1]),1,1,20,40,0,0,8);
+layers.forEach((l,i)=>drawCrop(x,tintedTex(imgs[i+1],MC_COLORS[l.col][1]),1,1,20,40,0,0,8))};
+$("#banAdd").onclick=()=>{if(layers.length>=6){alert("Maksymalnie 6 warstw na krośnie.");return}layers.push({pat:+$("#banPat").value,col:+$("#banCol").value});upd()};
+$("#banClear").onclick=()=>{layers=[];upd()};
+$("#banRand").onclick=()=>{base=Math.floor(Math.random()*16);layers=Array.from({length:2+Math.floor(Math.random()*4)},()=>({pat:Math.floor(Math.random()*BANNER_PATTERNS.length),col:Math.floor(Math.random()*16)}));upd()};
+$("#banPreset").onclick=()=>{base=15;layers=[{pat:9,col:14},{pat:35,col:0}];upd()};
+$("#banCopy").onclick=()=>{const colName=i=>MC_COLORS[i][0].toLowerCase().replace(/ /g,"_");
+const pats=layers.map(l=>`{pattern:"minecraft:${BANNER_PATTERNS[l.pat][0]}",color:"${colName(l.col)}"}`).join(",");
+const cmd=`/give @p minecraft:${colName(base)}_banner[minecraft:banner_patterns=[${pats}]]`;
+navigator.clipboard&&navigator.clipboard.writeText(cmd);alert("Skopiowano komendę:\n"+cmd)};
+upd()});
+/* ===== 13. FLIPY / FARMY ===== */
+function flipCalc(p){const qty=parseNum(p.qty),buy=parseNum(p.buy),sell=parseNum(p.sell),tax=parseNum(p.tax)/100,cap=parseNum(p.capital);
+const cost=buy*qty*(1+tax),rev=sell*qty,profit=rev-cost,roi=cost?profit/cost*100:0;
+const afford=cap>0&&buy>0?Math.min(qty,Math.floor(cap/(buy*(1+tax)))):qty;
+const capProfit=afford*(sell-buy*(1+tax));
+return{qty,buy,sell,tax,cost,rev,profit,roi,afford,capProfit,cap,
+minSell:buy*(1+tax),maxBuy:tax+1?sell/(1+tax):sell}}
+function farmCalc(p,simHours){const build=parseNum(p.build),hours=parseNum(p.hours)||1,tax=parseNum(p.tax)/100;
+let income,rawCost,products=0;
+if(p.crafter){products=parseNum(p.products);income=products*parseNum(p.prodPrice);rawCost=products*parseNum(p.rawPer)*parseNum(p.rawPrice)}
+else{income=parseNum(p.income);rawCost=parseNum(p.rawCost)}
+const scale=simHours?simHours/hours:1;income*=scale;rawCost*=scale;products*=scale;
+const netIncome=income*(1-tax),profitNoBuild=netIncome-rawCost,perHour=hours?profitNoBuild/(simHours||hours):0;
+const totalCost=build+rawCost,withBuild=profitNoBuild-build;
+const roi=totalCost?withBuild/totalCost*100:0;
+return{build,hours:simHours||hours,income,netIncome,rawCost,products,profitNoBuild,perHour,totalCost,withBuild,roi,
+payback:perHour>0?build/perHour:Infinity}}
+tab("flipy","💰 Flipy/farmy",el=>{
+let projects=store.get("projects",[]),journal=store.get("journal",[]);
+let view="lobby",current=null,simH=null;
+el.innerHTML=`<div class="card"><h2>💰 Flipy i farmy</h2>
+<div class="chips"><button id="ffLobby" class="on">Projekty</button><button id="ffJournal">Dziennik</button></div>
+<div id="ffBody"></div></div>`;
+const saveAll=()=>{store.set("projects",projects);store.set("journal",journal)};
+const body=()=>$("#ffBody");
+function projSummary(p){if(p.type==="flip"){const c=flipCalc(p);return{profit:c.profit,roi:c.roi,invest:c.cost,label:`${fmt(c.profit)} (${c.roi.toFixed(1)}%)`}}
+const c=farmCalc(p);return{profit:c.profitNoBuild,roi:c.roi,invest:c.totalCost,label:`${fmt(c.profitNoBuild)} • ${fmt(c.perHour)}/h`}}
+function drawLobby(){view="lobby";$("#ffLobby").classList.add("on");$("#ffJournal").classList.remove("on");
+body().innerHTML=`<div class="row"><div><label>Szukaj projektu</label><input id="ffSearch" placeholder="nazwa..."></div>
+<div><label>Sortowanie</label><select id="ffSort"><option value="recent">Ostatnie</option><option value="roi">Najlepszy zwrot %</option><option value="profit">Największy zysk</option><option value="invest">Najmniejszy wkład</option></select></div></div>
+<label><input type="checkbox" id="ffPlus"> Tylko na plusie</label>
+<div style="margin:10px 0"><button class="btn" id="newFlip">+ Nowy flip</button><button class="btn" id="newFarm">+ Nowa farma</button></div>
+<div id="ffList"></div>`;
+const drawList=()=>{const q=$("#ffSearch").value.toLowerCase(),sort=$("#ffSort").value,plus=$("#ffPlus").checked;
+let rows=projects.map((p,i)=>({p,i,s:projSummary(p)})).filter(r=>r.p.name.toLowerCase().includes(q)&&(!plus||r.s.profit>0));
+rows.sort((a,b)=>sort==="roi"?b.s.roi-a.s.roi:sort==="profit"?b.s.profit-a.s.profit:sort==="invest"?a.s.invest-b.s.invest:b.p.updated-a.p.updated);
+$("#ffList").innerHTML=rows.length?rows.map((r,rank)=>`<div class="kv"><span><b>#${rank+1} ${esc(r.p.name)}</b> <span class="badge">${r.p.type==="flip"?"flip":"farma"}</span><br><span class="${r.s.profit>=0?"good":"bad"}">${r.s.profit>=0?"+":""}${r.s.label}</span></span>
+<span><button class="btn ghost" data-open="${r.i}">Otwórz</button><button class="btn danger" data-del="${r.i}">Usuń</button></span></div>`).join(""):'<p class="muted">Brak projektów. Utwórz pierwszy flip albo farmę.</p>';
+$$("#ffList [data-open]").forEach(b=>b.onclick=()=>drawProject(+b.dataset.open));
+$$("#ffList [data-del]").forEach(b=>b.onclick=()=>{if(confirm("Usunąć projekt?")){projects.splice(+b.dataset.del,1);saveAll();drawList()}})};
+["ffSearch","ffSort","ffPlus"].forEach(id=>$("#"+id).oninput=drawList);
+$("#newFlip").onclick=()=>{projects.push({type:"flip",name:"Nowy flip",item:"",buy:"",sell:"",qty:"1",tax:"2",capital:"",updated:Date.now()});saveAll();drawProject(projects.length-1)};
+$("#newFarm").onclick=()=>{projects.push({type:"farm",name:"Nowa farma",build:"",hours:"1",income:"",rawCost:"0",tax:"0",crafter:false,rawName:"",rawPrice:"",rawPer:"9",prodName:"",prodPrice:"",products:"",updated:Date.now()});saveAll();drawProject(projects.length-1)};
+drawList()}
+function field(label,id,val,ph){return`<div><label>${label}</label><input id="${id}" value="${esc(val??"")}" placeholder="${ph||""}"></div>`}
+function drawProject(i){current=i;simH=null;const p=projects[i];
+const isFlip=p.type==="flip";
+body().innerHTML=`<button class="btn ghost" id="ffBack">← Lobby</button>
+<h3>${isFlip?"Flip":"Farma"}: ${esc(p.name)}</h3>
+<div class="row">${field("Nazwa projektu","f_name",p.name)}${isFlip?field("Nazwa itemu","f_item",p.item,"np. Netherite Block"):""}</div>
+${isFlip?`<div class="row">${field("Cena skupu (szt.)","f_buy",p.buy,"np. 177m")}${field("Cena sprzedaży (szt.)","f_sell",p.sell,"np. 186m")}</div>
+<div class="row3">${field("Ilość","f_qty",p.qty,"np. 10k")}${field("Podatek / prowizja %","f_tax",p.tax)}${field("Twój kapitał (opcjonalnie)","f_capital",p.capital,"np. 270m")}</div>`
+:`<div class="row">${field("Koszt budowy farmy (wymagany)","f_build",p.build,"np. 2m")}${field("Czas farmienia (h)","f_hours",p.hours)}</div>
+<label><input type="checkbox" id="f_crafter" ${p.crafter?"checked":""}> Farma typu crafter (surowce → produkt)</label>
+<div id="crafterBox" style="display:${p.crafter?"block":"none"}"><h3>Surowce i produkt</h3>
+<div class="row">${field("Nazwa surowca","f_rawName",p.rawName,"np. Bone Meal")}${field("Cena surowca (szt.)","f_rawPrice",p.rawPrice)}</div>
+<div class="row3">${field("Surowca na 1 produkt","f_rawPer",p.rawPer)}${field("Nazwa produktu","f_prodName",p.prodName,"np. Bone Block")}${field("Cena produktu (szt.)","f_prodPrice",p.prodPrice)}</div>
+${field("Ilość wyprodukowanych produktów","f_products",p.products)}
+<p class="muted" id="craftEq"></p></div>
+<div id="plainBox" style="display:${p.crafter?"none":"block"}"><div class="row">${field("Dochód z tego czasu","f_income",p.income)}${field("Koszt surowców (razem)","f_rawCost",p.rawCost)}</div></div>
+${field("Prowizja / podatek %","f_tax",p.tax)}
+<h3>Czas symulacji farmienia</h3><div class="chips" id="simChips">${[1,5,10,24].map(h=>`<button data-sim="${h}">${h}h</button>`).join("")}</div>
+<div class="row"><div><label>Własna liczba godzin</label><input id="simCustom" placeholder="np. 2,5"></div>
+<div><label>&nbsp;</label><button class="btn ghost" id="simReset">Wróć do wpisanego czasu</button></div></div>`}
+<div id="ffResult"></div>
+<h3>Scenariusze</h3><div id="ffScen"></div>
+<button class="btn" id="ffToJournal">Zapisz wynik do dziennika</button>`;
+$("#ffBack").onclick=drawLobby;
+const read=()=>{p.name=$("#f_name").value;p.updated=Date.now();
+if(isFlip){p.item=$("#f_item").value;p.buy=$("#f_buy").value;p.sell=$("#f_sell").value;p.qty=$("#f_qty").value;p.tax=$("#f_tax").value;p.capital=$("#f_capital").value}
+else{p.build=$("#f_build").value;p.hours=$("#f_hours").value;p.tax=$("#f_tax").value;p.crafter=$("#f_crafter").checked;
+p.rawName=$("#f_rawName").value;p.rawPrice=$("#f_rawPrice").value;p.rawPer=$("#f_rawPer").value;p.prodName=$("#f_prodName").value;p.prodPrice=$("#f_prodPrice").value;p.products=$("#f_products").value;
+p.income=$("#f_income").value;p.rawCost=$("#f_rawCost").value}
+saveAll();calc()};
+const calc=()=>{if(isFlip){const c=flipCalc(p);
+$("#ffResult").innerHTML=`<div class="kv"><span>Werdykt</span><b class="${c.profit>0?"good":"bad"}">${c.profit>0?(c.roi>=5?"Opłaca się ✅":"Ledwo się opłaca ⚠️"):"Nie opłaca się ❌"}</b></div>
+<div class="kv"><span>Zysk</span><b class="big ${c.profit>=0?"good":"bad"}">${c.profit>=0?"+":""}${fmt(c.profit)} (${c.roi.toFixed(1)}%)</b></div>
+<div class="kv"><span>Koszt zakupu z podatkiem</span><b>${fmt(c.cost)}</b></div>
+<div class="kv"><span>Przychód ze sprzedaży</span><b>${fmt(c.rev)}</b></div>
+${c.cap>0&&c.afford<c.qty?`<div class="kv"><span>Zysk przy Twoim kapitale (${fmt(c.cap)} → ${fmtFull(c.afford)} szt.)</span><b class="gold">${c.capProfit>=0?"+":""}${fmt(c.capProfit)}</b></div>`:""}
+<div class="kv"><span>Min. cena sprzedaży (na zero)</span><b>${fmt(c.minSell)}</b></div>
+<div class="kv"><span>Maks. cena skupu (na zero)</span><b>${fmt(c.maxBuy)}</b></div>`;
+$("#ffScen").innerHTML=`<table><tr><th>Scenariusz</th><th>Zysk</th></tr>${[-10,-5,5,10].map(d=>{const q={...p,sell:String(c.sell*(1+d/100))};const cc=flipCalc(q);return`<tr><td>Cena sprzedaży ${d>0?"+":""}${d}%</td><td class="${cc.profit>=0?"good":"bad"}">${cc.profit>=0?"+":""}${fmt(cc.profit)}</td></tr>`}).join("")}
+${[-10,-5,5,10].map(d=>{const q={...p,buy:String(c.buy*(1+d/100))};const cc=flipCalc(q);return`<tr><td>Cena skupu ${d>0?"+":""}${d}%</td><td class="${cc.profit>=0?"good":"bad"}">${cc.profit>=0?"+":""}${fmt(cc.profit)}</td></tr>`}).join("")}</table>`;
+}else{const c=farmCalc(p,simH);
+if(p.crafter)$("#craftEq").textContent=`${p.rawPer||9} × ${p.rawName||"surowiec"} = 1 × ${p.prodName||"produkt"}`;
+$("#ffResult").innerHTML=`<p class="muted">Wynik dla czasu: <b>${c.hours}h</b>${simH?" (symulacja — zapisane liczby bez zmian)":""}</p>
+<div class="kv"><span>Zysk po odjęciu surowców (bez kosztu budowy)</span><b class="big ${c.profitNoBuild>=0?"good":"bad"}">${c.profitNoBuild>=0?"+":""}${fmt(c.profitNoBuild)}</b></div>
+<div class="kv"><span>Zysk na godzinę</span><b class="gold">${fmt(c.perHour)}/h</b></div>
+<div class="kv"><span>Dochód</span><b>${fmt(c.income)}</b></div>
+<div class="kv"><span>Koszt surowców</span><b>${fmt(c.rawCost)}</b></div>
+${p.crafter?`<div class="kv"><span>Produkty</span><b>${fmtFull(Math.round(c.products))} szt.</b></div>`:""}
+<div class="kv"><span>Koszt całkowity (budowa + surowce)</span><b>${fmt(c.build)} + ${fmt(c.rawCost)} = ${fmt(c.totalCost)}</b></div>
+<div class="kv"><span>Wynik z wliczoną ceną budowy</span><b class="${c.withBuild>=0?"good":"bad"}">${c.withBuild>=0?"+":""}${fmt(c.withBuild)} (${c.roi.toFixed(1)}%)</b></div>
+<div class="kv"><span>Czas zwrotu kosztu budowy</span><b>${isFinite(c.payback)?c.payback.toFixed(1)+" h":"—"}</b></div>`;
+const scenRows=[-10,-5,5,10].map(d=>{let q={...p};if(p.crafter)q.prodPrice=String(parseNum(p.prodPrice)*(1+d/100));else q.income=String(parseNum(p.income)*(1+d/100));
+const cc=farmCalc(q,simH);return`<tr><td>${p.crafter?"Cena produktu":"Dochód"} ${d>0?"+":""}${d}%</td><td class="${cc.profitNoBuild>=0?"good":"bad"}">${cc.profitNoBuild>=0?"+":""}${fmt(cc.profitNoBuild)}</td></tr>`}).join("");
+const scenRaw=p.crafter?[-10,-5,5,10].map(d=>{const q={...p,rawPrice:String(parseNum(p.rawPrice)*(1+d/100))};const cc=farmCalc(q,simH);
+return`<tr><td>Cena surowca ${d>0?"+":""}${d}%</td><td class="${cc.profitNoBuild>=0?"good":"bad"}">${cc.profitNoBuild>=0?"+":""}${fmt(cc.profitNoBuild)}</td></tr>`}).join(""):"";
+$("#ffScen").innerHTML=`<table><tr><th>Scenariusz</th><th>Zysk po surowcach</th></tr>${scenRows}${scenRaw}</table>`}};
+$$("#ffBody input").forEach(inp=>inp.addEventListener("input",read));
+if(!isFlip){$("#f_crafter").onchange=()=>{$("#crafterBox").style.display=$("#f_crafter").checked?"block":"none";$("#plainBox").style.display=$("#f_crafter").checked?"none":"block";read()};
+$$("#simChips button").forEach(b=>b.onclick=()=>{simH=+b.dataset.sim;$$("#simChips button").forEach(x=>x.classList.toggle("on",x===b));calc()});
+$("#simCustom").oninput=()=>{const v=parseFloat($("#simCustom").value.replace(",","."));simH=v>0?v:null;calc()};
+$("#simReset").onclick=()=>{simH=null;$("#simCustom").value="";$$("#simChips button").forEach(x=>x.classList.remove("on"));calc()}}
+$("#ffToJournal").onclick=()=>{let invested,recovered;
+if(isFlip){const c=flipCalc(p);invested=Math.round(c.cost);recovered=Math.round(c.rev)}
+else{const c=farmCalc(p);invested=Math.round(c.totalCost);recovered=Math.round(c.netIncome)}
+journal.push({type:p.type,name:p.name,invested,recovered,date:new Date().toISOString().slice(0,10),note:"z projektu"});saveAll();alert("Zapisano do dziennika")};
+calc()};
+function drawJournal(){view="journal";$("#ffJournal").classList.add("on");$("#ffLobby").classList.remove("on");
+body().innerHTML=`<h3>Dziennik zrealizowanych flipów i farm</h3>
+<div class="row"><div><label>Filtr</label><select id="jFilter"><option value="">Wszystkie</option><option value="flip">Flipy</option><option value="farm">Farmy</option></select></div>
+<div><label>Sortowanie</label><select id="jSort"><option value="date">Data (najnowsze)</option><option value="profit">Zarobek (największy)</option></select></div></div>
+<div id="jSummary"></div><div id="jList"></div>
+<h3>Nowy wpis</h3><div class="row">${field("Nazwa","j_name","")}<div><label>Typ</label><select id="j_type"><option value="flip">Flip</option><option value="farm">Farma</option></select></div></div>
+<div class="row">${field("Kwota włożona","j_inv","","np. 170m")}${field("Kwota odzyskana","j_rec","","np. 182m")}</div>
+<div class="row"><div><label>Data</label><input id="j_date" type="date" value="${new Date().toISOString().slice(0,10)}"></div>${field("Notatka","j_note","")}</div>
+<button class="btn" id="jAdd">Dodaj wpis</button>`;
+const draw=()=>{const f=$("#jFilter").value;let rows=journal.map((j,i)=>({j,i})).filter(r=>!f||r.j.type===f);
+rows.sort((a,b)=>$("#jSort").value==="profit"?(b.j.recovered-b.j.invested)-(a.j.recovered-a.j.invested):b.j.date.localeCompare(a.j.date));
+const totInv=journal.reduce((s,j)=>s+j.invested,0),totRec=journal.reduce((s,j)=>s+j.recovered,0),plus=journal.filter(j=>j.recovered>j.invested).length;
+$("#jSummary").innerHTML=`<div class="kv"><span>Łączny zarobek</span><b class="big ${totRec-totInv>=0?"good":"bad"}">${totRec-totInv>=0?"+":""}${fmt(totRec-totInv)}</b></div>
+<div class="kv"><span>Włożone / odzyskane</span><b>${fmt(totInv)} / ${fmt(totRec)}</b></div>
+<div class="kv"><span>Wpisy na plusie</span><b>${plus} / ${journal.length}</b></div>`;
+$("#jList").innerHTML=rows.length?rows.map(r=>{const pr=r.j.recovered-r.j.invested;return`<div class="kv"><span><b>${esc(r.j.name)}</b> <span class="badge">${r.j.type}</span> <span class="muted">${r.j.date} ${esc(r.j.note||"")}</span><br><span class="${pr>=0?"good":"bad"}">${pr>=0?"+":""}${fmt(pr)}</span> <span class="muted">(${fmt(r.j.invested)} → ${fmt(r.j.recovered)})</span></span>
+<button class="btn danger" data-jdel="${r.i}">Usuń</button></div>`}).join(""):'<p class="muted">Dziennik jest pusty.</p>';
+$$("#jList [data-jdel]").forEach(b=>b.onclick=()=>{journal.splice(+b.dataset.jdel,1);saveAll();draw()})};
+["jFilter","jSort"].forEach(id=>$("#"+id).onchange=draw);
+$("#jAdd").onclick=()=>{journal.push({type:$("#j_type").value,name:$("#j_name").value||"Wpis",invested:parseNum($("#j_inv").value),recovered:parseNum($("#j_rec").value),date:$("#j_date").value,note:$("#j_note").value});saveAll();draw()};
+draw()}
+$("#ffLobby").onclick=drawLobby;$("#ffJournal").onclick=drawJournal;drawLobby()});
+/* ===== 14. SURVIVAL ===== */
+const SURVIVAL_GOALS=["Zrób drewniane narzędzia","Zdobądź kamienne narzędzia","Zbuduj schronienie na pierwszą noc","Zdobądź żelazo i tarczę","Zrób łóżko","Załóż farmę jedzenia","Zdobądź diamenty","Zaczaruj item na Enchanting Table","Zbuduj portal do Netheru","Zdobądź Blaze Rods i Ender Pearle","Zrób Eyes of Ender","Znajdź stronghold","Pokonaj Ender Dragona","Zdobądź Elytrę","Zbuduj automatyczną farmę (np. żelaza)","Zdobądź pełną netheritową zbroję","Pokonaj Withera i postaw Beacon","Zdobądź wszystkie trimy na zbroję","Zbuduj dużą bazę z magazynem","Zdobądź 100% advancementów"];
+const BUILD_IDEAS=["Domek na drzewie z linowym mostem","Zamek na wzgórzu z fosą","Podwodna baza ze szkła","Farma w kształcie stodoły z wiatrakiem","Wieża czarodzieja z fioletowym dachem","Port z latarnią morską","Japońska pagoda nad stawem","Baza w jaskini z wodospadem","Średniowieczna wioska z rynkiem","Statek piracki na oceanie","Igloo z sekretnym wejściem pod ziemię","Szklarnia z tropikalnymi roślinami","Kopalnia z wagonikami i stacją","Most wiszący nad kanionem","Biblioteka w ogromnym dębie","Arena do walk z mobami","Baza w Netherze z czarnego kamienia","End City w stylu własnej bazy","Automatyczny magazyn z sorterem itemów","Ogród zen z bambusami i stawem z koi","Zamek z lodu na zamarzniętym jeziorze","Podziemne miasto z grzybami","Kolejka górska przez cały biom","Pomnik z coppera, który utlenia się z czasem","Farma pszczół z kolorowymi ulami","Obserwatorium z teleskopem na dachu","Tawerna przy drodze z pokojami dla gości","Labirynt z żywopłotu ze skarbem w środku","Wiszący ogród na klifie","Stacja kolejowa z peronami i zegarem"];
+tab("survival","🏕️ Survival",el=>{
+let done=store.get("survival",{});
+el.innerHTML=`<div class="card"><h2>🏕️ Survival — cele</h2>
+<div class="progress"><div id="survBar"></div></div><p id="survPct" class="muted"></p>
+<div id="survList"></div>
+<h3>🎲 Losowy pomysł na budowę</h3>
+<p id="buildIdea" class="big" style="font-size:20px">Kliknij przycisk, żeby wylosować pomysł.</p>
+<button class="btn" id="rollIdea">Losuj pomysł</button></div>`;
+const draw=()=>{const n=SURVIVAL_GOALS.filter((_,i)=>done[i]).length;
+$("#survBar").style.width=(n/SURVIVAL_GOALS.length*100)+"%";
+$("#survPct").textContent=`Ukończono ${n} / ${SURVIVAL_GOALS.length} celów (${Math.round(n/SURVIVAL_GOALS.length*100)}%)`;
+$("#survList").innerHTML=SURVIVAL_GOALS.map((g,i)=>`<div class="check ${done[i]?"done":""}"><input type="checkbox" data-goal="${i}" ${done[i]?"checked":""}><span class="nm">${g}</span></div>`).join("");
+$$("#survList [data-goal]").forEach(c=>c.onchange=()=>{done[c.dataset.goal]=c.checked;store.set("survival",done);draw()})};
+$("#rollIdea").onclick=()=>{$("#buildIdea").textContent="🏗️ "+BUILD_IDEAS[Math.floor(Math.random()*BUILD_IDEAS.length)]};
+draw()});
+/* ===== 15. OBRAŻENIA ===== */
+const WEAPONS=[["Wooden Sword",4,"sword"],["Stone Sword",5,"sword"],["Iron Sword",6,"sword"],["Diamond Sword",7,"sword"],["Netherite Sword",8,"sword"],["Wooden Axe",7,"axe"],["Stone Axe",9,"axe"],["Iron Axe",9,"axe"],["Diamond Axe",9,"axe"],["Netherite Axe",10,"axe"],["Trident",9,"trident"],["Mace (z wysokości 1 bloku)",6,"mace"],["Bow (pełne naciągnięcie)",9,"bow"],["Crossbow",9,"bow"],["Fist (pięść)",1,"none"]];
+const ARMORS=[["Brak zbroi",0,0],["Leather (pełny zestaw)",7,0],["Chainmail (pełny zestaw)",12,0],["Iron (pełny zestaw)",15,0],["Diamond (pełny zestaw)",20,8],["Netherite (pełny zestaw)",20,12],["Turtle Shell + reszta Iron",17,0]];
+tab("obrazenia","⚔️ Obrażenia",el=>{
+el.innerHTML=`<div class="card"><h2>⚔️ Kalkulator obrażeń i zbroi</h2>
+<label>Broń</label><select id="dmgWeapon">${selOpts(WEAPONS.map((w,i)=>[i,w[0]+" — "+w[1]+" HP"]),4)}</select>
+<div class="row3"><div><label>Sharpness / Power / Density</label><select id="dmgSharp">${selOpts([0,1,2,3,4,5],5)}</select></div>
+<div><label>Smite / Bane / Impaling</label><select id="dmgSmite">${selOpts([0,1,2,3,4,5],0)}</select></div>
+<div><label>Breach (buława)</label><select id="dmgBreach">${selOpts([0,1,2,3,4],0)}</select></div></div>
+<label><input type="checkbox" id="dmgCrit"> Krytyczne uderzenie (×1,5, tylko wręcz)</label>
+<label><input type="checkbox" id="dmgUndead"> Cel jest undead / stawonóg / wodny (dla Smite/Bane/Impaling)</label>
+<h3>Zbroja przeciwnika</h3>
+<div class="row"><div><label>Zestaw zbroi</label><select id="dmgArmor">${selOpts(ARMORS.map((a,i)=>[i,a[0]]),4)}</select></div>
+<div><label>Protection (na każdej części)</label><select id="dmgProt">${selOpts([0,1,2,3,4],4)}</select></div></div>
+<label>Serca celu (HP)</label><input id="dmgHp" type="number" value="20" min="1">
+<div id="dmgOut"></div></div>`;
+const upd=()=>{const w=WEAPONS[+$("#dmgWeapon").value];let dmg=w[1];
+const sharp=+$("#dmgSharp").value,smite=+$("#dmgSmite").value,breach=+$("#dmgBreach").value;
+if(sharp>0)dmg+=w[2]==="bow"?Math.ceil((dmg)*(0.25*(sharp+1)))-0:0.5*sharp+0.5;
+if(w[2]==="mace"&&sharp>0)dmg+=sharp*0.5;
+if(smite>0&&$("#dmgUndead").checked)dmg+=2.5*smite;
+if($("#dmgCrit").checked&&w[2]!=="bow")dmg*=1.5;
+const armor=ARMORS[+$("#dmgArmor").value];let points=armor[1],tough=armor[2];
+points=Math.max(0,points-breach*3);
+const reduction=Math.min(20,Math.max(points/5,points-dmg/(2+tough/4)))/25;
+let afterArmor=dmg*(1-reduction);
+const prot=+$("#dmgProt").value,epf=Math.min(20,prot*4);
+const final=afterArmor*(1-epf*0.04);
+const hp=+$("#dmgHp").value||20;
+$("#dmgOut").innerHTML=`<div class="kv"><span>Obrażenia bazowe z enchantami</span><b>${dmg.toFixed(2)} HP (${(dmg/2).toFixed(1)} ❤)</b></div>
+<div class="kv"><span>Po redukcji zbroi (${armor[0]})</span><b>${afterArmor.toFixed(2)} HP</b></div>
+<div class="kv"><span>Po Protection ${prot} na każdej części</span><b class="big gold">${final.toFixed(2)} HP (${(final/2).toFixed(2)} ❤)</b></div>
+<div class="kv"><span>Ciosów na zabicie celu (${hp} HP)</span><b>${final>0?Math.ceil(hp/final):"—"}</b></div>
+<small class="hint">Wzór redukcji zbroi i EPF jak w Java Edition. Breach odejmuje 15 pkt proc. skuteczności zbroi na poziom (tu uproszczone do −3 pkt pancerza/poziom).</small>`};
+$$("#tab-obrazenia select, #tab-obrazenia input").forEach(i=>i.oninput=upd);upd()});
+/* ===== 16. POSTĘPY (advancementy) ===== */
+const ADV={
+"Minecraft":[["Stone Age","Mine Stone with your new Pickaxe","c"],["Getting an Upgrade","Construct a better Pickaxe","c"],["Acquire Hardware","Smelt an Iron Ingot","c"],["Suit Up","Protect yourself with a piece of iron armor","c"],["Hot Stuff","Fill a Bucket with lava","c"],["Isn't It Iron Pick?","Upgrade your Pickaxe","c"],["Not Today, Thank You","Deflect a projectile with a Shield","c"],["Ice Bucket Challenge","Obtain a block of Obsidian","c"],["Diamonds!","Acquire diamonds","c"],["We Need to Go Deeper","Build, light, and enter a Nether Portal","c"],["Cover Me with Diamonds","Diamond armor saves lives","c"],["Enchanter","Enchant an item at an Enchanting Table","c"],["Zombie Doctor","Weaken and then cure a Zombie Villager","g"],["Eye Spy","Follow an Eye of Ender","c"],["The End?","Enter the End Portal","c"]],
+"Nether":[["Return to Sender","Destroy a Ghast with a fireball","ch",50],["Those Were the Days","Enter a Bastion Remnant","c"],["Hidden in the Depths","Obtain Ancient Debris","c"],["Subspace Bubble","Use the Nether to travel 7 km in the Overworld","ch",100],["A Terrible Fortress","Break your way into a Nether Fortress","c"],["Who is Cutting Onions?","Obtain Crying Obsidian","c"],["Oh Shiny","Distract Piglins with gold","c"],["This Boat Has Legs","Ride a Strider with a Warped Fungus on a Stick","c"],["Uneasy Alliance","Rescue a Ghast from the Nether, bring it home... and then kill it","ch",100],["War Pigs","Loot a Chest in a Bastion Remnant","c"],["Cover Me in Debris","Get a full suit of Netherite armor","ch",100],["Spooky Scary Skeleton","Obtain a Wither Skeleton's skull","c"],["Into Fire","Relieve a Blaze of its rod","c"],["Not Quite \"Nine\" Lives","Charge a Respawn Anchor to the maximum","c"],["Feels Like Home","Take a Strider for a loooong ride on a lava lake in the Overworld","c"],["Hot Tourist Destinations","Explore all Nether biomes","ch",100],["Withering Heights","Summon the Wither","c"],["Local Brewery","Brew a Potion","c"],["Bring Home the Beacon","Construct and place a Beacon","c"],["A Furious Cocktail","Have every potion effect applied at the same time","ch",100],["Beaconator","Bring a Beacon to full power","g"],["How Did We Get Here?","Have every effect applied at the same time","ch",100,1]],
+"The End":[["Free the End","Good luck","c"],["The Next Generation","Hold the Dragon Egg","g"],["Remote Getaway","Escape the island","c"],["The End... Again...","Respawn the Ender Dragon","g"],["You Need a Mint","Collect Dragon's Breath in a Glass Bottle","g"],["The City at the End of the Game","Go on in, what could happen?","c"],["Sky's the Limit","Find Elytra","g"],["Great View From Up Here","Levitate up 50 blocks from the attacks of a Shulker","ch",50]],
+"Przygoda":[["Voluntary Exile","Kill a raid captain","c",0,1],["Is It a Bird?","Look at a Parrot through a Spyglass","c"],["Monster Hunter","Kill any hostile monster","c"],["The Power of Books","Read the power signal of a Chiseled Bookshelf using a Comparator","c"],["What a Deal!","Successfully trade with a Villager","c"],["Crafting a New Look","Craft trimmed armor at a Smithing Table","c"],["Honey, I'm Home","Take a Honey Block slide","c"],["Sticky Situation","Jump into a Honey Block to break your fall","c"],["Ol' Betsy","Shoot a Crossbow","c"],["Surge Protector","Protect a Villager from an undesired shock without starting a fire","c"],["Caves & Cliffs","Free fall from the top of the world to the bottom and survive","c"],["Respecting the Remnants","Brush a Suspicious block to obtain a Pottery Sherd","c"],["Sneak 100","Sneak near a Sculk Sensor or Warden to prevent it from detecting you","c"],["Sound of Music","Make the Meadows come alive with the sound of music from a Jukebox","c"],["Light as a Rabbit","Walk on Powder Snow... without sinking in it","c"],["Is It a Plane?","Look at the Ender Dragon through a Spyglass","c"],["Very Very Frightening","Strike a Villager with lightning","c"],["Is It a Balloon?","Look at a Ghast through a Spyglass","c"],["A Throwaway Joke","Throw a Trident at something","c"],["Take Aim","Shoot something with an Arrow","c"],["Monsters Hunted","Kill one of every hostile monster","ch",100],["Postmortal","Use a Totem of Undying to cheat death","g"],["Hired Help","Summon an Iron Golem to help defend a village","g"],["Star Trader","Trade with a Villager at the build height limit","c"],["Smithing with Style","Apply Spire, Snout, Rib, Ward, Silence, Vex, Tide, Wayfinder trims","ch",100],["Two Birds, One Arrow","Kill two Phantoms with a piercing Arrow","ch",100],["Who's the Pillager Now?","Give a Pillager a taste of their own medicine","c"],["Arbalistic","Kill five unique mobs with one crossbow shot","ch",100,1],["Adventuring Time","Discover every biome","ch",100],["Lighten Up","Scrape a Copper Bulb with an Axe to make it brighter","c"],["Under Lock and Key","Unlock a Vault with a Trial Key","c"],["Revaulting","Unlock an Ominous Vault with an Ominous Trial Key","g"],["Blowback","Kill a Breeze with a deflected Wind Charge","ch",100],["Who Needs Rockets?","Use a Wind Charge to launch yourself upward 8 blocks","c"],["Crafters Crafting Crafters","Be near a Crafter when it crafts a Crafter","c"],["Minecraft: Trial(s) Edition","Step foot in a Trial Chamber","c"],["Over-Overkill","Deal 50 hearts of damage in a single hit using the Mace","ch",100],["Heart Transplanter","Place a Creaking Heart between two Pale Oak Logs","c"],["Sweet Dreams","Sleep in a Bed to change your respawn point","c"],["Hero of the Village","Successfully defend a village from a raid","ch",100,1],["Country Lode, Take Me Home","Use a Compass on a Lodestone","c"],["Bullseye","Hit the bullseye of a Target block from at least 30 meters away","ch",100],["Sniper Duel","Kill a Skeleton from at least 50 meters away","ch",100],["Careful Restoration","Make a Decorated Pot out of 4 Pottery Sherds","c"],["Isn't It Scute?","Get Armadillo Scutes from an Armadillo using a Brush","c"],["It Spreads","Kill a mob near a Sculk Catalyst","ch",100],["Mob Kabob","Hit five mobs in the same Charge attack using the Spear","g"]],
+"Hodowla":[["The Parrots and the Bats","Breed two animals together","c"],["Best Friends Forever","Tame an animal","c"],["Glow and Behold!","Make the text of any kind of sign glow","c"],["Fishy Business","Catch a fish","c"],["Total Beelocation","Move a Bee Nest or Beehive with 3 Bees inside using Silk Touch","c"],["Bukkit Bukkit","Catch a Tadpole in a Bucket","c"],["Smells Interesting","Obtain a Sniffer Egg","c",0,1],["Little Sniffs","Feed a Snifflet","c",0,1],["A Seedy Place","Plant a seed and watch it grow","c"],["Wax On","Apply Honeycomb to a Copper block!","c"],["Two by Two","Breed all the animals!","ch",100],["A Complete Catalogue","Tame all Cat variants!","ch",100],["Tactical Fishing","Catch a Fish... without a Fishing Rod!","c"],["The Cutest Predator","Catch an Axolotl in a Bucket","c"],["The Healing Power of Friendship!","Team up with an Axolotl and win a fight","c"],["Planting the Past","Plant any Sniffer seed","c",0,1],["A Balanced Diet","Eat everything that is edible, even if it's not good for you","ch",100],["Serious Dedication","Use a Netherite Ingot to upgrade a Hoe","ch",100],["Whatever Floats Your Goat!","Get in a Boat and float with a Goat","c"],["Bee Our Guest","Use a Campfire to collect Honey from a Beehive using a Glass Bottle","c"],["Wax Off","Scrape Wax off of a Copper block!","c"],["When the Squad Hops into Town","Get each Frog variant on a Lead","c"],["With Our Powers Combined!","Have all Froglights in your inventory","ch",100],["You've Got a Friend in Me","Have an Allay deliver items to you","c",0,1],["Birthday Song","Have an Allay drop a Cake at a Note Block","c",0,1],["Shear Brilliance","Remove Wolf Armor from a Wolf using Shears","c"],["Good as New","Fully repair damaged Wolf Armor using Armadillo Scutes","c"],["The Whole Pack","Tame one of each Wolf variant","ch",100],["Stay Hydrated!","Place a Dried Ghast block into water","c"],["Uh-Oh","Have a Sulfur Cube absorb a TNT block","c"]]};
+tab("postepy","🏆 Postępy",el=>{
+let done=store.get("advancements",{});
+const all=[];Object.entries(ADV).forEach(([cat,list])=>list.forEach((a,i)=>all.push({cat,name:a[0],desc:a[1],type:a[2],xp:a[3]||0,hidden:!!a[4],ord:all.length,
+diff:a[2]==="ch"?5:a[2]==="g"?3:(i%3)+1,rare:a[2]==="ch"?5:a[4]?4:a[2]==="g"?3:2})));
+el.innerHTML=`<div class="card"><h2>🏆 Postępy — advancementy</h2>
+<div class="big" id="advPct"></div><div class="progress"><div id="advBar"></div></div>
+<div id="advCats" style="margin:10px 0"></div>
+<div class="row"><div><label>Kategoria</label><select id="advCat"><option value="">Wszystkie</option>${Object.keys(ADV).map(c=>`<option>${c}</option>`).join("")}</select></div>
+<div><label>Typ</label><select id="advType"><option value="">Wszystkie</option><option value="c">Common (zwykłe)</option><option value="g">Goal (cele)</option><option value="ch">Challenge (wyzwania)</option></select></div></div>
+<div class="row"><div><label>Status</label><select id="advStatus"><option value="">Wszystkie</option><option value="todo">Do zrobienia</option><option value="done">Zrobione</option></select></div>
+<div><label>Sortowanie</label><select id="advSort"><option value="game">Kolejność gry</option><option value="easy">Najłatwiejsze</option><option value="hard">Najtrudniejsze</option><option value="rare">Najrzadsze</option><option value="az">A–Z</option></select></div></div>
+<label>Szukaj</label><input id="advSearch" placeholder="nazwa advancementu...">
+<div style="margin:10px 0"><button class="btn ghost" id="advAll">Zaznacz widoczne</button><button class="btn danger" id="advReset">Resetuj wszystko</button></div>
+<div id="advList"></div></div>`;
+const typeName={c:"common",g:"goal",ch:"challenge"};
+const draw=()=>{const total=all.length,n=all.filter(a=>done[a.name]).length;
+$("#advPct").textContent=`${n} / ${total} — ${(n/total*100).toFixed(1)}%`;
+$("#advBar").style.width=(n/total*100)+"%";
+$("#advCats").innerHTML=Object.keys(ADV).map(c=>{const list=all.filter(a=>a.cat===c),d=list.filter(a=>done[a.name]).length;
+return`<span class="badge">${c}: ${d}/${list.length} (${Math.round(d/list.length*100)}%)</span>`}).join("");
+const cat=$("#advCat").value,ty=$("#advType").value,st=$("#advStatus").value,q=$("#advSearch").value.toLowerCase(),sort=$("#advSort").value;
+let rows=all.filter(a=>(!cat||a.cat===cat)&&(!ty||a.type===ty)&&(!st||(st==="done")===!!done[a.name])&&(a.name.toLowerCase().includes(q)||a.desc.toLowerCase().includes(q)));
+rows.sort((a,b)=>sort==="easy"?a.diff-b.diff||a.ord-b.ord:sort==="hard"?b.diff-a.diff||a.ord-b.ord:sort==="rare"?b.rare-a.rare||a.ord-b.ord:sort==="az"?a.name.localeCompare(b.name):a.ord-b.ord);
+$("#advList").innerHTML=rows.length?rows.map(a=>`<div class="check ${done[a.name]?"done":""}"><input type="checkbox" data-adv="${esc(a.name)}" ${done[a.name]?"checked":""}>
+<span><span class="nm"><b>${esc(a.name)}</b></span> <span class="badge">${a.cat}</span><span class="badge">${typeName[a.type]}</span>${a.xp?`<span class="badge">+${a.xp} XP</span>`:""}${a.hidden?'<span class="badge">ukryty</span>':""}
+<br><small class="muted">${esc(a.desc)} • trudność ${"★".repeat(a.diff)}${"☆".repeat(5-a.diff)}</small></span></div>`).join(""):'<p class="muted">Brak wyników.</p>';
+$$("#advList [data-adv]").forEach(c=>c.onchange=()=>{done[c.dataset.adv]=c.checked;store.set("advancements",done);draw()});
+el._visible=rows};
+["advCat","advType","advStatus","advSort"].forEach(id=>$("#"+id).onchange=draw);
+$("#advSearch").oninput=draw;
+$("#advAll").onclick=()=>{(el._visible||[]).forEach(a=>done[a.name]=true);store.set("advancements",done);draw()};
+$("#advReset").onclick=()=>{if(confirm("Zresetować wszystkie advancementy?")){done={};store.set("advancements",done);draw()}};
+draw()});
+/* ===== 17. TELLRAW ===== */
+const TELL_COLORS=[["black","#000000"],["dark_blue","#0000AA"],["dark_green","#00AA00"],["dark_aqua","#00AAAA"],["dark_red","#AA0000"],["dark_purple","#AA00AA"],["gold","#FFAA00"],["gray","#AAAAAA"],["dark_gray","#555555"],["blue","#5555FF"],["green","#55FF55"],["aqua","#55FFFF"],["red","#FF5555"],["light_purple","#FF55FF"],["yellow","#FFFF55"],["white","#FFFFFF"]];
+tab("tellraw","💬 Tellraw",el=>{
+el.innerHTML=`<div class="card"><h2>💬 Generator /tellraw</h2>
+<p class="muted">Piszesz i edytujesz w tym samym polu — wygląda jak czat w grze. Zaznacz fragment tekstu, żeby zmienić tylko jego kolor i formatowanie.</p>
+<div id="tellText" contenteditable="true" spellcheck="false"><span style="color:#FFAA00">Witaj na serwerze!</span></div>
+<p class="muted" id="tellSelInfo">Bez zaznaczenia zmiany obejmują całą wiadomość.</p>
+<label>Kolor zaznaczenia</label><div id="tellPalette">${TELL_COLORS.map(c=>`<span class="swatch" data-color="${c[0]}" data-hex="${c[1]}" title="${c[0]}" style="background:${c[1]}"></span>`).join("")}</div>
+<div class="row"><div><label>Kolor RGB</label><input type="color" id="tellRgb" value="#ff5555"></div>
+<div><label>Hex</label><input id="tellHex" placeholder="#FF5555"></div></div>
+<div class="chips" style="margin:10px 0">
+<button data-fmt="bold"><b>B</b> Bold</button><button data-fmt="italic"><i>I</i> Italic</button>
+<button data-fmt="underline"><u>U</u> Underlined</button><button data-fmt="strikeThrough"><s>S</s> Strikethrough</button>
+<button id="tellObf">Obfuscated</button></div>
+<button class="btn ghost" id="tellAll">Zaznacz wszystko</button>
+<button class="btn ghost" id="tellClear">Wyczyść formatowanie</button>
+<div class="row"><div><label>Selektor</label><select id="tellSel"><option>@a</option><option>@p</option><option>@s</option><option>@r</option><option>@e</option></select></div>
+<div><label>Format gry</label><select id="tellVer"><option value="new">1.21.5+</option><option value="old">do 1.21.4</option></select></div></div>
+<div class="row"><div><label>Kliknięcie</label><select id="tellClick"><option value="">Brak</option><option value="open_url">Otwórz link</option><option value="run_command">Wykonaj komendę</option><option value="suggest_command">Podpowiedz komendę</option><option value="copy_to_clipboard">Kopiuj do schowka</option></select></div>
+<div><label>Wartość kliknięcia</label><input id="tellClickVal" placeholder="https://... albo /komenda"></div></div>
+<label>Hover (tekst po najechaniu)</label><input id="tellHover" placeholder="opcjonalnie">
+<button class="btn" id="tellGen">Generuj komendę</button>
+<button class="btn ghost" id="tellCopy">Kopiuj komendę</button>
+<code class="cmd" id="tellOut">Kliknij „Generuj komendę”.</code>
+<small class="hint" id="tellLen"></small></div>`;
+const box=$("#tellText");let savedRange=null;
+const saveSel=()=>{const s=getSelection();if(s.rangeCount&&box.contains(s.anchorNode)){savedRange=s.getRangeAt(0).cloneRange();
+$("#tellSelInfo").textContent=s.isCollapsed?"Bez zaznaczenia zmiany obejmują całą wiadomość.":"Zaznaczono: „"+s.toString()+"” — zmiany dotyczą tylko tego fragmentu."}};
+document.addEventListener("selectionchange",saveSel);
+function withSelection(fn){box.focus();const s=getSelection();
+if(!savedRange||savedRange.collapsed){const r=document.createRange();r.selectNodeContents(box);s.removeAllRanges();s.addRange(r)}
+else{s.removeAllRanges();s.addRange(savedRange)}
+fn();saveSel()}
+function applyColor(hex,name){withSelection(()=>{document.execCommand("foreColor",false,hex);
+$$("#tellText font, #tellText span").forEach(n=>{if(n.style&&n.style.color){n.dataset.mcColor=name||hex}})})}
+$$("#tellPalette .swatch").forEach(s=>s.onclick=()=>applyColor(s.dataset.hex,s.dataset.color));
+$("#tellRgb").oninput=()=>applyColor($("#tellRgb").value,$("#tellRgb").value);
+$("#tellHex").onchange=()=>{let v=$("#tellHex").value.trim();if(v&&v[0]!=="#")v="#"+v;if(/^#[0-9a-fA-F]{6}$/.test(v))applyColor(v,v)};
+$$("#tab-tellraw [data-fmt]").forEach(b=>b.onclick=()=>withSelection(()=>document.execCommand(b.dataset.fmt)));
+$("#tellObf").onclick=()=>withSelection(()=>{const s=getSelection();if(!s.rangeCount)return;const r=s.getRangeAt(0);
+const span=document.createElement("span");span.dataset.obf="1";span.style.letterSpacing="2px";
+try{r.surroundContents(span)}catch(e){span.appendChild(r.extractContents());r.insertNode(span)}});
+$("#tellAll").onclick=()=>{box.focus();const r=document.createRange();r.selectNodeContents(box);const s=getSelection();s.removeAllRanges();s.addRange(r);saveSel()};
+$("#tellClear").onclick=()=>{box.textContent=box.textContent};
+function rgbToHex(rgb){const m=rgb.match(/\d+/g);if(!m)return null;return"#"+m.slice(0,3).map(x=>(+x).toString(16).padStart(2,"0")).join("").toUpperCase()}
+function fragments(){const out=[];
+function walk(node,style){if(node.nodeType===3){if(node.textContent)out.push({text:node.textContent,...style});return}
+if(node.nodeType!==1)return;const st={...style};const tag=node.tagName.toLowerCase();
+if(tag==="b"||tag==="strong"||(node.style&&node.style.fontWeight==="bold"))st.bold=true;
+if(tag==="i"||tag==="em"||(node.style&&node.style.fontStyle==="italic"))st.italic=true;
+const td=(node.style&&node.style.textDecoration)||"";
+if(tag==="u"||td.includes("underline"))st.underlined=true;
+if(tag==="s"||tag==="strike"||td.includes("line-through"))st.strikethrough=true;
+if(node.dataset&&node.dataset.obf)st.obfuscated=true;
+if(node.dataset&&node.dataset.mcColor)st.color=node.dataset.mcColor;
+else if(node.style&&node.style.color){const hex=rgbToHex(node.style.color);const named=TELL_COLORS.find(c=>c[1].toUpperCase()===hex);st.color=named?named[0]:hex}
+else if(tag==="font"&&node.getAttribute("color"))st.color=node.getAttribute("color");
+[...node.childNodes].forEach(c=>walk(c,st))}
+walk(box,{});return out}
+function buildCmd(){const frags=fragments();const ver=$("#tellVer").value;
+const clickAction=$("#tellClick").value,clickVal=$("#tellClickVal").value.trim(),hover=$("#tellHover").value.trim();
+function decorate(obj){if(clickAction&&clickVal){if(ver==="new")obj.click_event={action:clickAction,[clickAction==="open_url"?"url":clickAction==="copy_to_clipboard"?"value":"command"]:clickVal};
+else obj.clickEvent={action:clickAction==="copy_to_clipboard"?"copy_to_clipboard":clickAction,value:clickVal}}
+if(hover){if(ver==="new")obj.hover_event={action:"show_text",value:hover};else obj.hoverEvent={action:"show_text",contents:{text:hover}}}return obj}
+let payload;
+if(frags.length===1)payload=decorate({...frags[0]});
+else payload=decorate({text:"",extra:frags});
+return"/tellraw "+$("#tellSel").value+" "+JSON.stringify(payload)}
+$("#tellGen").onclick=()=>{const cmd=buildCmd();$("#tellOut").textContent=cmd;$("#tellLen").textContent="Długość komendy: "+cmd.length+" znaków"};
+$("#tellCopy").onclick=()=>{const cmd=buildCmd();$("#tellOut").textContent=cmd;navigator.clipboard&&navigator.clipboard.writeText(cmd);alert("Skopiowano komendę")}});
+/* start */
+initSettings();buildNav();
+</script>
+</body>
+</html>
